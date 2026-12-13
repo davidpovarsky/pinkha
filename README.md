@@ -333,3 +333,6 @@ End users never touch any of this.
 
 - **pinkha**: to be determined
 - **[chaqaq](https://crates.io/crates/chaqaq)**: MIT OR Apache-2.0
+
+
+[מפת הקוד · Project code atlas](CODE_ATLAS.md)

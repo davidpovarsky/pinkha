@@ -1,0 +1,331 @@
+path	category	comparison	object	mode	bytes
+.github/dependabot.yml	בנייה וכלים	נתיב משותף שהשתנה	d6d1f9d8ac0607b1eaadc891fd9b2b0ee7046fd9	100644	1136
+.github/workflows/appstore.yml	בנייה וכלים	ללא התאמה במקור	56e8492d117d450eef8f7eebc5fa72b9455ddfc2	100644	4086
+.github/workflows/branch-policy.yml	בנייה וכלים	נתיב משותף שהשתנה	4812b67a8e4a33de6f5449818c7d05d6fb581c1a	100644	1821
+.github/workflows/build-ipa.yml	בנייה וכלים	ללא התאמה במקור	cbc4867ed6e21ff5ff77c365667089f522ffa5dc	100644	7170
+.github/workflows/ci.yml	בנייה וכלים	נתיב משותף שהשתנה	24a317a97cd9cbf9457415d5e8c3d0aec561cdcc	100644	8686
+.github/workflows/live-activity-bridge.yml	בנייה וכלים	ללא התאמה במקור	871a2a9d248a81ef5e5499aacb1e7b0907c4f327	100644	1322
+.github/workflows/testflight.yml	בנייה וכלים	ללא התאמה במקור	7699d4f3abce5e59702514682bd0c6952f785266	100644	6225
+.gitignore	אחר	נתיב משותף שהשתנה	15cff6bd08254b9696d316e5a011b458769f45d4	100644	1515
+CLAUDE.md	תיעוד וראיות	נתיב משותף שהשתנה	985ed8ad192d8a24e4145fc9c1f924e13ac4b71a	100644	61616
+Cargo.lock	בנייה וכלים	נתיב משותף שהשתנה	c30fc9b33ad991eb24b090eec4ea65393a7dc1ae	100644	58476
+Cargo.toml	בנייה וכלים	נתיב משותף שהשתנה	5fecbcf34ee21ad6fa162675de538466502d3005	100644	1144
+Gemfile	אחר	זהה למקור	676aa3ecb8bd4124f03478a0839ccf0d820c21b5	100644	688
+Gemfile.lock	בנייה וכלים	זהה למקור	58801350a1c00e424090606c229a562416cbcf54	100644	6575
+PROJECT_BOARD.md	תיעוד וראיות	ללא התאמה במקור	720b9a33fd3eb2ee8ccf466e98ef8ce4af8f9e08	100644	1330
+README.md	תיעוד וראיות	נתיב משותף שהשתנה	d34991ae2c8eac7e717d89f34c035729ce041bd9	100644	16776
+app/Config/Secrets.xcconfig.example	בנייה וכלים	נתיב משותף שהשתנה	b18d75b74e8f1b1b539b3f6c042d68a90b59afb1	100644	1932
+app/Packages/PinkhaComposer/Package.resolved	בנייה וכלים	זהה למקור	110686a9e3b5b0795cd5c9213fe47fcce3e2a966	100644	392
+app/Packages/PinkhaComposer/Package.swift	בנייה וכלים	זהה למקור	95b20a96bb4ded189e5572d1be78dabfc4dcd8b5	100644	1086
+app/Packages/PinkhaComposer/Sources/PinkhaComposer/Composer.swift	מימוש נוסף	נתיב משותף שהשתנה	e3c17c6d05dd9c3d07c949dac469ab811a8c29de	100644	7204
+app/Packages/PinkhaComposer/Sources/PinkhaComposer/StandaloneStyle.swift	רכיבי ממשק	זהה למקור	be39d6e67a1fbe1d353037cc8e54476919f207ea	100644	2125
+app/Packages/PinkhaCore/Package.resolved	בנייה וכלים	זהה למקור	78fd5532bc835a0a067d4fee409fd6aad848204d	100644	392
+app/Packages/PinkhaCore/Package.swift	בנייה וכלים	זהה למקור	3bf2d7214574a8c453c1cfbfffc9af653bc90547	100644	1089
+app/Packages/PinkhaCore/Sources/PinkhaCore/AppSettings.swift	מימוש נוסף	נתיב משותף שהשתנה	7dc4f785faae0ef94b0f45f5b0a2e668c3975c3a	100644	16658
+app/Packages/PinkhaCore/Sources/PinkhaCore/CoversDirectory.swift	מימוש נוסף	זהה למקור	6bef3ffdcdfc2e969326d4e48aa0875a2e21f2c1	100644	1851
+app/Packages/PinkhaCore/Sources/PinkhaCore/Haptic.swift	מימוש נוסף	זהה למקור	e4cbe5d20a751bf3e99e32e744aeeaf35c37d3be	100644	4987
+app/Packages/PinkhaCore/Sources/PinkhaCore/ISO8601DateFormatter+FullRfc.swift	מימוש נוסף	זהה למקור	3114ee5b43b3e6df7a5d053670da66fc473b7737	100644	1903
+app/Packages/PinkhaCore/Sources/PinkhaCore/Keychain.swift	מימוש נוסף	זהה למקור	dcfc7acabc59a170eed73619d717a48dba3ae5b8	100644	3212
+app/Packages/PinkhaCore/Sources/PinkhaCore/Observability.swift	מימוש נוסף	נתיב משותף שהשתנה	dcc6f6a2ccb854d8d81a22a2033d2fa9002df401	100644	3315
+app/Packages/PinkhaCore/Sources/PinkhaCore/PinkhaStore.swift	מצב ובקרים	נתיב משותף שהשתנה	a731f798c93378a668c41fcdc900348098a7e118	100644	18335
+app/Packages/PinkhaCore/Sources/PinkhaCore/Resilience.swift	מימוש נוסף	זהה למקור	775e7fc5eff0bd41774d68c70c8394609a8c4f25	100644	3047
+app/Packages/PinkhaCore/Sources/PinkhaCore/SettingsView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	6ac59cfbf5109db1c7f01d5b3e7e54cbe97c87ca	100644	9185
+app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit/KeyboardSwipeDismiss.swift	מימוש נוסף	נתיב משותף שהשתנה	9a4cd86a5f3b4ac61e406f6164f569ef6246324a	100644	7731
+app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit/SafariSwitcher.swift	מימוש נוסף	נתיב משותף שהשתנה	7756c4cfff4e94604885087fe515c7aea050e64d	100644	34642
+app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit/TabSnapshotCache.swift	אחסון ונתונים	זהה למקור	09d1cb32113f8b643549e0031d08f1ff263c1fe4	100644	4129
+app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit/UIKitContextMenu.swift	מימוש נוסף	זהה למקור	6639643509e5a100dde03e7e1fddf5d6229ea997	100644	6194
+app/Packages/PinkhaCore/Sources/PinkhaCore/WorkspaceItem.swift	מימוש נוסף	זהה למקור	e31db7d3a40ef22b4fc02e171c21b29d135fb0d8	100644	1416
+app/Packages/PinkhaDesignSystem/Package.swift	בנייה וכלים	זהה למקור	d2593a507fc4413f26da836c04ed7d3190045a92	100644	951
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/CoverImageView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	ded8035fe5692648c4a8b19b482f45ad18e290b6	100644	3453
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/LockToolbarButton.swift	רכיבי ממשק	זהה למקור	5f3973451a8f5e66775d2aed47b4afc050f45f6d	100644	3315
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/PropertyInputRow.swift	רכיבי ממשק	נתיב משותף שהשתנה	8c9cc16ccaa52a87f22a53b889f4717bb0305c75	100644	6040
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/SectionHeader.swift	מימוש נוסף	נתיב משותף שהשתנה	25c5c5bceccbb747cd641183b58802dc1488a01c	100644	875
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/SystemAlertCard.swift	רכיבי ממשק	זהה למקור	ccc80e492ce7acce3108b7e2223c0cbe60a3554e	100644	7505
+app/Packages/PinkhaFFI/Package.swift	בנייה וכלים	זהה למקור	2dc9226a98a20355616c5594ef7e3aefcb7e7d63	100644	1207
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/BlockContent.swift	מימוש נוסף	זהה למקור	54afbd6691518bcf646a57aff85faabb696f92d6	100644	8599
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/Book.swift	מימוש נוסף	זהה למקור	fd6419271363663f0db80d8a391a124be2064766	100644	3349
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/DateGrouping.swift	מימוש נוסף	זהה למקור	bc89af8050785c218a0a65d123424a0abea3ba7c	100644	4574
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/Entry.swift	מימוש נוסף	זהה למקור	c7dc9336db1e29437779197e347638adb6432d4d	100644	2197
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/Leaf.swift	מימוש נוסף	נתיב משותף שהשתנה	b64dea52d973d51f9656964a2b4359b3f0689573	100644	7357
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/PinkhaApi+Typed.swift	שירותים וגישור	זהה למקור	3555139e361ff434db95feada2ac5316719ad5b3	100644	5325
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/Property.swift	מימוש נוסף	זהה למקור	826363883188633af33b9ca7a98d217a0d60df62	100644	4991
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/PropertyValue.swift	מימוש נוסף	זהה למקור	e01b550715adc522824516dff28d153643df5dba	100644	4256
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/View.swift	מסכים ותצוגה	נתיב משותף שהשתנה	c796d148c58d9aed94600892142d0c839fab9949	100644	5653
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/pinkha.swift	מימוש נוסף	נתיב משותף שהשתנה	558ea7356b08ad0c4b77c5f54a79de6430e45cd4	100644	131685
+app/Packages/PinkhaFeatures/Package.resolved	בנייה וכלים	זהה למקור	e20b70e7dbae059af6425b4a83196ea8539d808f	100644	392
+app/Packages/PinkhaFeatures/Package.swift	בנייה וכלים	זהה למקור	923e4c03b663a61c91d5f9b0ec94f5472e1c93b0	100644	4014
+app/Packages/PinkhaFeatures/Sources/BookFeature/BookCascadeDialogs.swift	מסכים ותצוגה	זהה למקור	3c055d20b45a7f8104d72cdade302a6f361839e3	100644	2974
+app/Packages/PinkhaFeatures/Sources/BookFeature/BookHeader.swift	מימוש נוסף	נתיב משותף שהשתנה	16154f03ed064f8541e78e57626e4bfdb40c2c8e	100644	11169
+app/Packages/PinkhaFeatures/Sources/BookFeature/BookToolbar.swift	מימוש נוסף	זהה למקור	368c6a5e8787fb0e5f7684a83d903bccfd6c0cf7	100644	14813
+app/Packages/PinkhaFeatures/Sources/BookFeature/BookView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	0e88087fa5d9e2b1fc3efdc876aa6b115647e03d	100644	4366
+app/Packages/PinkhaFeatures/Sources/BookFeature/BookViewModel.swift	מצב ובקרים	נתיב משותף שהשתנה	57a8588fdeacdf4eb30713d6e1a9524009430fe4	100644	39551
+app/Packages/PinkhaFeatures/Sources/BookFeature/BooksHomeView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	7bd7ff8ac16a539a1cc7789e0b648a41af176e1d	100644	6125
+app/Packages/PinkhaFeatures/Sources/BookFeature/Sheets/BookDateGroupingSheet.swift	מסכים ותצוגה	זהה למקור	43487ec97bf388d709669bf545abc87c2f51e717	100644	10445
+app/Packages/PinkhaFeatures/Sources/BookFeature/Sheets/BookFilterSheet.swift	מסכים ותצוגה	זהה למקור	39ad720b26dde660773951839e0c381a19f3762f	100644	3160
+app/Packages/PinkhaFeatures/Sources/BookFeature/Sheets/BookPropertiesSheet.swift	מסכים ותצוגה	זהה למקור	f2274bf2ae01ab19284a97f6dff846bbc451647c	100644	5229
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookBoardView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	012031a314952800be2aede3cd6bcd26349da9e7	100644	4281
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookCalendarView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	0b28821a418231869801bad73589bb50b5f6e0e2	100644	10698
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookGalleryView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	db11711a7b21c14abd93732e98dacd338157ead9	100644	3194
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookGroupHeader.swift	מסכים ותצוגה	נתיב משותף שהשתנה	69aa9e1f5613f3dd1dbe9c8c39b3f12cd5466082	100644	1940
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookListView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	5da62a39d9453ed42492261a33ec2d0574dc25c8	100644	20446
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookTableView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	5ef31a453467f4377d61e49646541abb1329f012	100644	31800
+app/Packages/PinkhaFeatures/Sources/ImportFeature/BearImportView.swift	מסכים ותצוגה	זהה למקור	0208ff0d7eac5bb9af421fe81375cd8ece94022a	100644	7430
+app/Packages/PinkhaFeatures/Sources/ImportFeature/CraftCombinedImportView.swift	מסכים ותצוגה	זהה למקור	fba25b59c0f58092094882fd0ec14f727e38249f	100644	12836
+app/Packages/PinkhaFeatures/Sources/ImportFeature/CraftTextBundleImportView.swift	מסכים ותצוגה	זהה למקור	d6f3b60f09912aa9849a9e997473ee430d42ac42	100644	7073
+app/Packages/PinkhaFeatures/Sources/ImportFeature/NotionImportView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	212d1a7da621dfa8223b1040d7765a63625a9f19	100644	22574
+app/Packages/PinkhaFeatures/Sources/ImportFeature/NotionOAuth2.swift	מימוש נוסף	נתיב משותף שהשתנה	aa337f48243a50717aebfb39945fc1a442bd83e9	100644	12984
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks/BlockRows.swift	רכיבי ממשק	נתיב משותף שהשתנה	1c8fa75d55740567707f063b9320cf0bf8363300	100644	34658
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks/BlockRowsExtra.swift	מימוש נוסף	נתיב משותף שהשתנה	afde9804d1ac7b745cd79a8e3feec289e977196a	100644	5398
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks/EmbedMetadata.swift	מימוש נוסף	זהה למקור	8a8d3052b347f6e556733f9528bf7226d264cc54	100644	9776
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks/EmbedRowView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	67bc2a1ebda175ddf6551dff91116d7491aa6fa7	100644	7892
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/EditableBlock.swift	מימוש נוסף	נתיב משותף שהשתנה	235a807d9d0ce9b2f77e75da2ca1047f91955acf	100644	4504
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/EmojiPicker.swift	מימוש נוסף	זהה למקור	7d936da14e3b38222aafd59effd8447a1c3b43ec	100644	6372
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/ExpandingBlockFAB.swift	מימוש נוסף	זהה למקור	951be9b46ef6d801fe53167c9db226bac56afb1c	100644	5653
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafDecor.swift	מימוש נוסף	נתיב משותף שהשתנה	a198db31c25e4ee86a848fd8e355d5035f93a620	100644	11303
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafTitle.swift	מימוש נוסף	נתיב משותף שהשתנה	33cede749092c90bbf72270272ee71d688a25c14	100644	6452
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafView+BlockCallbacks.swift	מסכים ותצוגה	נתיב משותף שהשתנה	ac63dac440bfa8e15d2d0284c3af28ab3c5947eb	100644	12363
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafView+Toolbar.swift	מסכים ותצוגה	נתיב משותף שהשתנה	9618950afd49c60c9deb852301342bca4e6b9e67	100644	20663
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	337a0e0211a4b90b68d894bd0d3586490937ce12	100644	25566
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewHelpers.swift	מימוש נוסף	נתיב משותף שהשתנה	08f646637bb9733a438e91ade5549abdead687a8	100644	4258
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewModel+Blocks.swift	מצב ובקרים	נתיב משותף שהשתנה	a66e488d1eecd28cd808b3c1888b44eb87edea15	100644	15556
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewModel+Persistence.swift	מצב ובקרים	נתיב משותף שהשתנה	2d7e9fb9c39e068d571c3c90ecc047a2b958a27a	100644	7479
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewModel+TitleCover.swift	מצב ובקרים	נתיב משותף שהשתנה	85a702f3dccdc837dec16db1f03848ff0ef986a8	100644	6917
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewModel+Undo.swift	מצב ובקרים	נתיב משותף שהשתנה	01196ad1075d72693bed113804e716ecd047d905	100644	1939
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewModel.swift	מצב ובקרים	נתיב משותף שהשתנה	749788d910d0b3ff91e2978d087f98c807c6d782	100644	5640
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Sheets/BindLeafToBookSheet.swift	מסכים ותצוגה	זהה למקור	2c32a54ae8c8dca4ba93b1d8a006861ba00fd2c9	100644	7475
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Sheets/LeafPublishDateSheet.swift	מסכים ותצוגה	זהה למקור	9cb7b0fd10dce5485de3e1426fcbf8602b12cb3f	100644	3862
+app/Packages/PinkhaFeatures/Sources/LeafFeature/TabManager.swift	מימוש נוסף	זהה למקור	fd8f611c154c1d4b617429d349ab653730ee50b9	100644	8841
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/AllLeavesSwitcher.swift	מימוש נוסף	נתיב משותף שהשתנה	b2474a604640e922a3fed44accff2c80df07632a	100644	11500
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/CompostView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	93c697c2dd101dd8f04eb4f0772803639de00b85	100644	11836
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/CreateBubble.swift	מימוש נוסף	נתיב משותף שהשתנה	4f26e736ec63818a4b88dfa7f9cbe94cb8d81437	100644	10328
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/CreateLeafSheet.swift	מסכים ותצוגה	נתיב משותף שהשתנה	fe6b756dfae457493dd3dc2b11183bc72f3a941d	100644	21767
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/DraggedItem.swift	מימוש נוסף	זהה למקור	a15889d35efdf8d725ca45ce9e8dd4c4b5e8a7c9	100644	3153
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/InboxView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	76399fa2dcec1d60da743335959ef523e591739b	100644	1788
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LeafContextMenu.swift	מימוש נוסף	זהה למקור	e98355558249b43f94fb0213dbe6ad376d6e7b49	100644	5010
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LibraryEmptyState.swift	מצב ובקרים	נתיב משותף שהשתנה	22ee35d0624fd7e60ce72b14432ba6328de1e640	100644	618
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LibraryRoute.swift	ניווט ופעולות	זהה למקור	f6811696b9c814f0ad54f3e7ee14dafae59b3d67	100644	923
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LibraryRow.swift	רכיבי ממשק	זהה למקור	1c83d03a2849cc0eb08133ee66255a9e04baf930	100644	6048
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LibraryView+Sort.swift	מסכים ותצוגה	נתיב משותף שהשתנה	b0960f79cc8630bbd238e8bb28e9d37dac6a20c3	100644	15333
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LibraryView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	5fe5648c59e85badeeb6438d51c68bf25dcb2dc4	100644	35890
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/PinkhaStore+Composer.swift	מצב ובקרים	נתיב משותף שהשתנה	8f3fe263e59b34d5db306e0958fa6d55d852d256	100644	5947
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/RecentStrip.swift	מימוש נוסף	נתיב משותף שהשתנה	8c4f0ea262eb2c445f8359756ab92ce0e69e52ee	100644	15041
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/ShelfCascadeDialogs.swift	מסכים ותצוגה	זהה למקור	b17bc88f019ba87b48ed6cdd3bbc9079c84b4a1e	100644	1884
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/ShelfView.swift	מסכים ותצוגה	זהה למקור	455a7516f336a30f137dd8d64c1433d8c9b63dca	100644	28887
+app/Packages/PinkhaFeatures/Sources/SearchFeature/SearchView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	1367198e0b6d789d04bc2696d258f30faf5c4220	100644	10106
+app/Packages/PinkhaRichText/Package.swift	בנייה וכלים	זהה למקור	d2fe27237c670396956e0feac0ccb9202258bd05	100644	1157
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/ExpandingTextView.swift	מסכים ותצוגה	זהה למקור	6bde7b95d71bc29a76ee92e5eca312744164cbf6	100644	5303
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/MarkdownShortcuts.swift	מימוש נוסף	זהה למקור	ec0686675f7961697604f2dce47dedc4f48d2ff2	100644	4060
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/MentionBar.swift	מימוש נוסף	זהה למקור	9d232f9e238aaae9e172c9c858903688dbbce64f	100644	5546
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextAttributes.swift	מימוש נוסף	זהה למקור	db6dfc5336664a7e55bc4cfbee8c82d26c117d0b	100644	4289
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextConversion.swift	מימוש נוסף	זהה למקור	4fec0ba4bd7df832cdd7109c030106b9388907a5	100644	4154
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditor.swift	מימוש נוסף	נתיב משותף שהשתנה	a21941b67bf9a7d5745f7aed7fe5788d6ff86b68	100644	19554
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditorCoordinator+Menus.swift	ניווט ופעולות	זהה למקור	0b65afdc0ae93616a3b57a961b730d5061693c52	100644	13427
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditorCoordinator+Selection.swift	ניווט ופעולות	נתיב משותף שהשתנה	10963ff366c1d7cb0c0a205a5c3bae9735ddd626	100644	6869
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditorCoordinator+Style.swift	ניווט ופעולות	זהה למקור	66911f981bd62a0081bf6e87687780a6ae9babed	100644	8622
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditorCoordinator+Toolbar.swift	ניווט ופעולות	נתיב משותף שהשתנה	7ededc3a91644a900e5d47964582bfeed8aa28b7	100644	16451
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditorCoordinator.swift	ניווט ופעולות	נתיב משותף שהשתנה	c741d6ef6959a2e420cf2a9ff5313a51e0d82462	100644	30815
+app/Pinkha.icon/Assets/bol.png	משאבים ותרגום	זהה למקור	67f0a7fd6c5726c6d7a0e83d99371ea366686fc3	100644	25700191
+app/Pinkha.icon/icon.json	אחר	זהה למקור	23356b9c82ee29e433aec2baad2756aa63d576d6	100644	595
+app/Pinkha.xcodeproj/project.pbxproj	בנייה וכלים	נתיב משותף שהשתנה	a9928f5a9f157a30da8a0325d12f9157538a3c37	100644	51664
+app/Pinkha.xcodeproj/project.xcworkspace/contents.xcworkspacedata	אחר	זהה למקור	919434a6254f0e9651f402737811be6634a03e9c	100644	135
+app/Pinkha.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved	בנייה וכלים	זהה למקור	7cd0e1667a5e0d7eedd62461942400ed7aaed657	100644	392
+app/Pinkha.xcodeproj/xcshareddata/xcschemes/Pinkha.xcscheme	בנייה וכלים	נתיב משותף שהשתנה	3009f3a8d554a930e6c8ce7cca318d378bf5009e	100644	6580
+app/Pinkha.xcodeproj/xcshareddata/xcschemes/PinkhaRelease.xcscheme	בנייה וכלים	זהה למקור	451a817c5d32d41fb9f90deef2fe45935135f087	100644	3274
+app/Sources/App/AppDelegate.swift	מימוש נוסף	זהה למקור	a793f80b2aeef8f597bb2bdbe6fc9a16296a6397	100644	3705
+app/Sources/App/Composer+QuickActions.swift	מימוש נוסף	זהה למקור	f9f5ff5b9d71fe979d7bf8fe4297b9d1bce920e0	100644	1734
+app/Sources/App/ContentView.swift	מסכים ותצוגה	נתיב משותף שהשתנה	5f7dbad208f580e1013bea8c5993a0fd010615f0	100644	19086
+app/Sources/App/PinkhaApp.swift	מימוש נוסף	זהה למקור	cbfaa87dfcf55d00fa4ccecf514052b320c9110c	100644	4428
+app/Sources/App/SplashView.swift	מסכים ותצוגה	זהה למקור	6ce2dae9b7a88ac8a2c5876f3411c266f4de3070	100644	2255
+app/Sources/Assets.xcassets/AppIcon.appiconset/Contents.json	משאבים ותרגום	זהה למקור	13613e3ee1a9348462a11a77a619faa808a346eb	100644	177
+app/Sources/Assets.xcassets/Contents.json	משאבים ותרגום	זהה למקור	73c00596a7fca3f3d4bdd64053b69d86745f9e10	100644	63
+app/Sources/Assets.xcassets/LaunchLogo.imageset/Contents.json	משאבים ותרגום	זהה למקור	18ca46d3cb09b0f6a54e105adfcd72ee7f225650	100644	301
+app/Sources/Assets.xcassets/LaunchLogo.imageset/bol.png	משאבים ותרגום	זהה למקור	67f0a7fd6c5726c6d7a0e83d99371ea366686fc3	100644	25700191
+app/Sources/Info.plist	בנייה וכלים	נתיב משותף שהשתנה	fa263abe20846886c13d30c4fb1b5d50749b37bc	100644	2817
+app/Sources/InfoPlist.xcstrings	משאבים ותרגום	זהה למקור	77caa1e831aa79c55461d87ebee3e3e3f57cbb59	100644	842
+app/Sources/Localizable.xcstrings	משאבים ותרגום	נתיב משותף שהשתנה	4d6548b567509ffaa26f6b66a8648e7d64a8f54f	100644	99106
+app/Tests/Integration/BlockHierarchyTests.swift	בדיקות	זהה למקור	f27e6eb3b98a1f8ccf682b9d196e8b733319466d	100644	4558
+app/Tests/Integration/BlockOpsTests.swift	בדיקות	זהה למקור	b70f5843a17293c90d2237f53d94d6019f23f5dc	100644	3968
+app/Tests/Integration/ColorPersistenceTests.swift	בדיקות	זהה למקור	a406b8602cc442c8004d421dfc6b1fdf0ef9a930	100644	4163
+app/Tests/Integration/ConcurrencyTests.swift	בדיקות	זהה למקור	c97d38b7da93be2b97a69205b152f3a23dcfbf07	100644	1983
+app/Tests/Integration/CoverImageTests.swift	בדיקות	זהה למקור	8788552fca5cbfc2dddec2962edccdd71834aa4a	100644	2662
+app/Tests/Integration/DatabaseApiTests.swift	בדיקות	זהה למקור	e2458a3a182a1f931276804855df048fbeec74c8	100644	1879
+app/Tests/Integration/DatabaseEntitiesTests.swift	בדיקות	זהה למקור	653b853682cb294b9e299fb5a688d3499a290813	100644	3191
+app/Tests/Integration/DatabaseQueriesTests.swift	בדיקות	זהה למקור	7f7481065be89489d1d2cbd00e269cf5d74611bf	100644	5415
+app/Tests/Integration/DatabaseViewModelTests.swift	בדיקות	נתיב משותף שהשתנה	629606757f0802c9772402c52e7cd287b83b97e7	100644	7589
+app/Tests/Integration/DocumentApiTests.swift	בדיקות	זהה למקור	fa4c041be6ad35c84cda02df12392e81d75e5fdc	100644	2778
+app/Tests/Integration/DocumentViewModelTests.swift	בדיקות	זהה למקור	06ec6d53945acd4d3ca50f3dc5331a005bb0b95a	100644	4749
+app/Tests/Integration/EdgeCasesTests.swift	בדיקות	זהה למקור	2703c5110df34ee98b8eea85ff57f4dd3505e781	100644	3693
+app/Tests/Integration/EdgeOpsTests.swift	בדיקות	זהה למקור	3128864c2b25296bba9bfda56adaecc3d21fb1f5	100644	3957
+app/Tests/Integration/ImportIntegrationTests.swift	בדיקות	נתיב משותף שהשתנה	60b2f917321b11c214e330d72b240c7b0bdbc7a4	100644	8070
+app/Tests/Integration/PerformanceTests.swift	בדיקות	זהה למקור	9f3a587ef5df87c7b003ba2c904ba9479aed791d	100644	2404
+app/Tests/Integration/PersistenceTests.swift	בדיקות	זהה למקור	c010c98f87c1ae8c2d8239b902d22c691375a284	100644	3031
+app/Tests/Integration/ResilienceFFITests.swift	בדיקות	זהה למקור	9e60b72cbf459677dba2a44a7fa2ebe33b77d019	100644	1570
+app/Tests/Integration/SearchTests.swift	בדיקות	זהה למקור	0ca29828d29f3f9b0bd224067b3ef25613624465	100644	2060
+app/Tests/Integration/VMErrorHandlingTests.swift	בדיקות	זהה למקור	07f3e101b8aa688220a9481367dde10831414279	100644	2789
+app/Tests/UI/BlockPickerUITests.swift	בדיקות	נתיב משותף שהשתנה	a1afa0b2aad89f12ec58cd26bd7ef8007109734d	100644	1675
+app/Tests/UI/EmptyStateUITests.swift	בדיקות	נתיב משותף שהשתנה	6099c24ad02ef04642bae6b2fa288451e464f58b	100644	1028
+app/Tests/UI/HomeScreenUITests.swift	בדיקות	זהה למקור	e2e3000b843fe7857a761345dfa623e2537a465b	100644	2755
+app/Tests/UI/ImportUITests.swift	בדיקות	זהה למקור	3a7dffc4572da23fcaea211e9cbf7ca4d62d6d50	100644	9115
+app/Tests/UI/SeededDataUITests.swift	בדיקות	נתיב משותף שהשתנה	234f7ba834523eed65f7018e05014ba745b90fc5	100644	1836
+app/Tests/UI/SwipeDeleteUITests.swift	בדיקות	נתיב משותף שהשתנה	126a79e92c07fd42ed984e75463da71a4e0e7c76	100644	1106
+app/Tests/Unit/AttributedRoundTripTests.swift	בדיקות	זהה למקור	a465e0462f42d532274ffbe8bc3e6c43e569b180	100644	4037
+app/Tests/Unit/BlockContentFfiTests.swift	בדיקות	זהה למקור	a0b887013cb42a884d8e452898c96ededff2eed1	100644	7345
+app/Tests/Unit/CodableRoundTripTests.swift	בדיקות	זהה למקור	794f27cd77bf7e7de39251f73225941e71070a49	100644	5799
+app/Tests/Unit/DatabaseModelsTests.swift	בדיקות	זהה למקור	041df752dc9fa02a66774d621f71c9ff4252ad3a	100644	8928
+app/Tests/Unit/EditableBlockTests.swift	בדיקות	נתיב משותף שהשתנה	d61477f71b67ff01ee1fdad4bfea7ab500cdd138	100644	2358
+app/Tests/Unit/FontHelpersTests.swift	בדיקות	זהה למקור	d611822bf919fa7568917188d74b1fc53a3a9be2	100644	2202
+app/Tests/Unit/HelpersTests.swift	בדיקות	זהה למקור	88235d25db70300d4fea3cf3ad3b0b3e49775935	100644	3157
+app/Tests/Unit/MalformedJSONTests.swift	בדיקות	זהה למקור	93dd3dbce64ba373fd1a5832e5a45d8660e75762	100644	2688
+app/Tests/Unit/MarkdownShortcutTests.swift	בדיקות	זהה למקור	6cdde94ff843238ae662391e3d4f8ba7d853ab6c	100644	2456
+app/Tests/Unit/ModelsTests.swift	בדיקות	זהה למקור	4ca47611289c25bc70e9a4ae917dcb45b9c33dbe	100644	4087
+app/Tests/Unit/NotionOAuth2Tests.swift	בדיקות	נתיב משותף שהשתנה	b040eca0b7f861c7f5ad96d47698a05ac14c245d	100644	6078
+app/Tests/Unit/ObservabilityTests.swift	בדיקות	זהה למקור	fcde4d731cabcb0903fc43d6c3c6a851b60464aa	100644	1274
+app/Tests/Unit/ResilienceTests.swift	בדיקות	נתיב משותף שהשתנה	8c5b53358ab59fae215245670c0e7271cc61f8f0	100644	4172
+app/project.yml	בנייה וכלים	נתיב משותף שהשתנה	324216fcc1ef9cc0e161dab9b84902209eaf239f	100644	5000
+build-xcframework.sh	בנייה וכלים	נתיב משותף שהשתנה	3b7d84bad443107911f6d00c20d69a7879ef0c3f	100755	1517
+build.rs	מימוש נוסף	זהה למקור	5b110ed96851f341a4c7f9d0f650b259d34c9bc6	100644	75
+crates/chaqaq/Cargo.toml	בנייה וכלים	זהה למקור	ff53d4c7502d640be252b80625e69e18fa068bc0	100644	482
+crates/chaqaq/LICENSE-APACHE	אחר	זהה למקור	d645695673349e3947e8e5ae42332d0ac3164cd7	100644	11358
+crates/chaqaq/LICENSE-MIT	אחר	זהה למקור	ed059404b806430845da5134e3bf7cbf970c98bf	100644	1065
+crates/chaqaq/README.md	תיעוד וראיות	זהה למקור	7d10b9f7743189e8f8367d8ee33ef55ebd4ab9dc	100644	1915
+crates/chaqaq/src/commands.rs	מימוש נוסף	זהה למקור	c464956002298b37ea2dd3f7ccef7f98755eec3c	100644	9502
+crates/chaqaq/src/document.rs	מימוש נוסף	זהה למקור	d3808c12e3f9f64806f0ecf217dee5283a86532d	100644	1072
+crates/chaqaq/src/editor.rs	מימוש נוסף	זהה למקור	00f8c8ec7e6827152ae42c6afd51dfe682053b4b	100644	5496
+crates/chaqaq/src/lib.rs	מימוש נוסף	זהה למקור	66c874466dff04c3dfcc7ffb08c4db4fc60491a6	100644	1354
+crates/chaqaq/src/parser.rs	מימוש נוסף	זהה למקור	fbdb9f41027c8468931866127a42bf991619d06b	100644	10538
+crates/chaqaq/src/rich_text.rs	מימוש נוסף	זהה למקור	d5a2a85ef6b101cc6f5a31c070388b19dd2cc936	100644	11437
+crates/pinkha-mcp/Cargo.toml	בנייה וכלים	זהה למקור	2012facb9613c144f46fca7f51ad29d7d076eaea	100644	379
+crates/pinkha-mcp/README.md	תיעוד וראיות	זהה למקור	0096ab34ac1eb5c3804482ee83ebacbfb6d5dd03	100644	2782
+crates/pinkha-mcp/src/lib.rs	מימוש נוסף	זהה למקור	fdd414f0826316b810741476c1ba912cbd1727f1	100644	437
+crates/pinkha-mcp/src/main.rs	מימוש נוסף	נתיב משותף שהשתנה	1056d6dfdf48f306cd31fe2f773c23f23f377a35	100644	4188
+crates/pinkha-mcp/src/protocol.rs	מודלים וחוזים	זהה למקור	c85169dbae3f20d04c1e1eb2d2e01438cc229019	100644	1913
+crates/pinkha-mcp/src/tools.rs	מימוש נוסף	נתיב משותף שהשתנה	5a954f67f04d3f635a76787a247f2a977a6843e3	100644	42249
+crates/pinkha-mcp/tests/dispatch.rs	בדיקות	נתיב משותף שהשתנה	d6f58bfe639a3114f9c37d96056900ff414309ab	100644	26415
+crates/pinkha-mcp/tests/protocol.rs	בדיקות	זהה למקור	390ffdca5ae61aa4055c759455e44612a48ebc53	100644	3142
+crates/realm-codec/Cargo.toml	בנייה וכלים	זהה למקור	e9e038b008b501df4b590b9cd722125870c0dc3f	100644	454
+crates/realm-codec/README.md	תיעוד וראיות	זהה למקור	695bca07dca9e7ad14ea5199384cb5d623bafa14	100644	1900
+crates/realm-codec/src/format.rs	מימוש נוסף	נתיב משותף שהשתנה	a07764ee47c71a512c82b767f96b5a855753e78c	100644	4878
+crates/realm-codec/src/lib.rs	מימוש נוסף	זהה למקור	d70e5500fa9ba9f7e95f93aff59193ed52fa6b0c	100644	22172
+crates/realm-codec/src/reader.rs	מימוש נוסף	נתיב משותף שהשתנה	5609db5806b4a5c7c6738744bd87633f0be19068	100644	22803
+crates/realm-codec/src/write.rs	מימוש נוסף	זהה למקור	cffae6d3f4d847d18deb3973d53d982ee3307d28	100644	26339
+crates/realm-codec/tests/craft_integration.rs	בדיקות	זהה למקור	9b8169da6bb5a5fd5c9ec9bd640c0136baf18e46	100644	14255
+crates/realm-codec/tests/reader_new_format.rs	בדיקות	נתיב משותף שהשתנה	7e83fe2eec9151ae530fbdfdd1b289b1ef935bae	100644	32418
+crates/realm-codec/tests/reader_old_format.rs	בדיקות	זהה למקור	b105a5e6b5cd79d86cdf2d68d74667f24c6fa057	100644	14181
+fastlane/.env.example	בנייה וכלים	זהה למקור	c49220114b82f3d166a325161268b29e8fa9a59d	100644	1282
+fastlane/Appfile	בנייה וכלים	זהה למקור	da338227496199fabee193b3cd94a158ba9a68fe	100644	474
+fastlane/Fastfile	בנייה וכלים	נתיב משותף שהשתנה	adfbdbe24255af189f3836c245656c602d41fea4	100644	8139
+fastlane/Matchfile	בנייה וכלים	זהה למקור	850b593c05d575667e60a3c58f3769445c6fb55d	100644	938
+fastlane/Pluginfile	בנייה וכלים	זהה למקור	5435939319424a835f491c2812b4dbd59a9cf8fe	100644	101
+fastlane/changelog.txt	בנייה וכלים	זהה למקור	4773ef9efd93c0d41113baa3209a6385e4e14460	100644	68
+scripts/validate-project-board.sh	בנייה וכלים	ללא התאמה במקור	830231a8479d23b1b6cc86c17317d73b11289f81	100755	500
+src/application/book_repository.rs	אחסון ונתונים	נתיב משותף שהשתנה	3fcc4c67d3adeae0ccede91fba71d4794f94e86e	100644	1660
+src/application/book_use_cases/crud.rs	מימוש נוסף	נתיב משותף שהשתנה	e0610321094f034471686d9b834871c9a0a2bacc	100644	10722
+src/application/book_use_cases/mod.rs	מימוש נוסף	זהה למקור	82a98fcb26190b12b805fb3fc9e49001b418b8d7	100644	170
+src/application/book_use_cases/properties.rs	מימוש נוסף	זהה למקור	54b73ea50a7162cfbaf01593c8dbfae3ef131142	100644	5161
+src/application/book_use_cases/query.rs	מימוש נוסף	נתיב משותף שהשתנה	d1e37102416f306ef290b4780b7589e976ea46da	100644	31654
+src/application/book_use_cases/search_rollup.rs	מימוש נוסף	זהה למקור	b27c3315a7ee970cef748b45dbb4b6956d6e8c30	100644	5996
+src/application/book_use_cases/views.rs	מסכים ותצוגה	זהה למקור	e8d3f2c5a90f318d2e0a96fbc9cc16b89d2aacb7	100644	11043
+src/application/error.rs	מימוש נוסף	זהה למקור	50587419621468597612d83894d6d50aa78ceb14	100644	3687
+src/application/mod.rs	מימוש נוסף	נתיב משותף שהשתנה	fcc9e89c1d60f38ea0cdac259c43f618127a75bb	100644	196
+src/application/repository.rs	אחסון ונתונים	נתיב משותף שהשתנה	8a1f698ae75ad327eb249de123cdbaca9d863d98	100644	3151
+src/application/resilience.rs	מימוש נוסף	נתיב משותף שהשתנה	e4e6327769917cf5ec79bc517995d841f5254327	100644	4417
+src/application/shelf_repository.rs	אחסון ונתונים	זהה למקור	9beec89faa5e4672e97b25ef7cf73c1d4e37967a	100644	1985
+src/application/shelf_use_cases.rs	מימוש נוסף	נתיב משותף שהשתנה	37b9095ccf2221ad3dcbc575f192fcb79ee600d9	100644	2255
+src/application/unit_of_work.rs	מימוש נוסף	נתיב משותף שהשתנה	b6c3931db0591cd92857b20a795b81e2abb279e1	100644	7880
+src/application/use_cases/blocks.rs	מימוש נוסף	נתיב משותף שהשתנה	fd08099a9b072f56f3a7c026e732b90fb25634c7	100644	27552
+src/application/use_cases/book_leaf_sync.rs	שירותים וגישור	נתיב משותף שהשתנה	6132ca72642f4cccdccaf7302f8a9e7cfac606bf	100644	19837
+src/application/use_cases/leaf.rs	מימוש נוסף	נתיב משותף שהשתנה	611d08178c49902f4e8c0fdd5d4c29b72497963f	100644	11473
+src/application/use_cases/mod.rs	מימוש נוסף	נתיב משותף שהשתנה	47a7e08c3e881f365a796b99cc8683339be2d283	100644	166
+src/application/use_cases/search.rs	מימוש נוסף	נתיב משותף שהשתנה	d13546813e3f824221e2643616165d9f0affa054	100644	16274
+src/application/use_cases/trash.rs	מימוש נוסף	נתיב משותף שהשתנה	22dbec5f6bbcf9092fc2200d7085baff2da376c1	100644	944
+src/bin/uniffi-bindgen.rs	מימוש נוסף	זהה למקור	f6cff6cf1d99f5cd651e48956141b0c99c504fa8	100644	48
+src/domain/book/book.rs	מודלים וחוזים	נתיב משותף שהשתנה	a3a2bf31806ed6591b4cbf877e95faf0641a8b2d	100644	6258
+src/domain/book/entry.rs	מודלים וחוזים	זהה למקור	5fe607a945cf8062e74a40cd4ee5689fe29f5c67	100644	3728
+src/domain/book/mod.rs	מודלים וחוזים	זהה למקור	a8a8f48057feed7fc5d06c5bfc483df4e2d00a7f	100644	175
+src/domain/book/property.rs	מודלים וחוזים	זהה למקור	41edbebfe223f1c44d9fbb92714ed79146e191da	100644	4321
+src/domain/book/view.rs	מסכים ותצוגה	זהה למקור	4ed43b76e646c3a686068472b149e3731c1172bc	100644	9586
+src/domain/commands.rs	מודלים וחוזים	זהה למקור	8a0ecbfd4480c98ac447a2ffb422544bd7bf2531	100644	90
+src/domain/editor.rs	מודלים וחוזים	זהה למקור	aea8e00cdb79bcb38a026dd494d0b389549b87ec	100644	29
+src/domain/leaf.rs	מודלים וחוזים	נתיב משותף שהשתנה	47904e8e7fc071db7083c3d36f7ebbd1f49381be	100644	15803
+src/domain/mod.rs	מודלים וחוזים	נתיב משותף שהשתנה	ae8980eb9eaae82f43a30033df1591fcd50d5b45	100644	112
+src/domain/parser.rs	מודלים וחוזים	זהה למקור	fd25e1d825f7142871915b7d24e6e6d7d0696540	100644	30
+src/domain/rich_text.rs	מודלים וחוזים	זהה למקור	a21dcd750bb684410b98b62e353b0929f8f2f05b	100644	34
+src/domain/shelf.rs	מודלים וחוזים	זהה למקור	d461dc95d35c506c083fd378cbd40615c5821e74	100644	3722
+src/extractors/bear/mapper.rs	מימוש נוסף	נתיב משותף שהשתנה	33800576a59283093404fa3b85fb25dd45a0a7e4	100644	16727
+src/extractors/bear/mod.rs	מימוש נוסף	נתיב משותף שהשתנה	b712a672da25f2f8fdbe86dd7912ccabf4e5c73c	100644	3990
+src/extractors/bear/reader.rs	מימוש נוסף	זהה למקור	6d7834b3ea884cd512afe88b9aab97b9bbea01eb	100644	3343
+src/extractors/bear/schema.rs	מודלים וחוזים	זהה למקור	e026b1f5687fefc0007c51014b3c2851a60ad2fe	100644	987
+src/extractors/craft/client.rs	שירותים וגישור	זהה למקור	14ab068dd67f93d867151f711d0e1ac6b218fc20	100644	670
+src/extractors/craft/mapper.rs	מימוש נוסף	זהה למקור	72afe19c2c3b0a05334ec5b4a8158be6579661db	100644	262
+src/extractors/craft/mod.rs	מימוש נוסף	נתיב משותף שהשתנה	29cfc2aa791e954867c484569ab2c549a58784b2	100644	13658
+src/extractors/craft/schema.rs	מודלים וחוזים	זהה למקור	d49ec35c1306ae9e58f4014edaa98c58b8cb597c	100644	258
+src/extractors/craft_combined/mod.rs	מימוש נוסף	נתיב משותף שהשתנה	b124a9e1a380c19e89cccd497ad51fc515575559	100644	14718
+src/extractors/craft_textbundle/mod.rs	מימוש נוסף	נתיב משותף שהשתנה	515422a9bab591f66beebb795976f44c45eab28a	100644	9764
+src/extractors/mod.rs	מימוש נוסף	נתיב משותף שהשתנה	e20cfe65453c70048ff7293cf5ea9e4a375ab0c8	100644	5036
+src/extractors/notion/assets.rs	מימוש נוסף	נתיב משותף שהשתנה	3f08aa79eac83e5959228285258442ef1af0689c	100644	5468
+src/extractors/notion/client.rs	שירותים וגישור	זהה למקור	b991d0548bda841f6391f6f6c05eca98eb388ade	100644	14638
+src/extractors/notion/mapper.rs	מימוש נוסף	נתיב משותף שהשתנה	74434be5cd395e33ac48559f5f453683692f0357	100644	39742
+src/extractors/notion/mentions.rs	מימוש נוסף	נתיב משותף שהשתנה	31e678f652497f731ba076552ea4c9d2443544bc	100644	12751
+src/extractors/notion/mod.rs	מימוש נוסף	נתיב משותף שהשתנה	ee18a26a6bca6f7ea92c6c46b150829bf6ab8500	100644	39914
+src/extractors/notion/schema.rs	מודלים וחוזים	נתיב משותף שהשתנה	f2b6b565c2c93aff976e54c030801e3b39888812	100644	17195
+src/extractors/traits.rs	מימוש נוסף	נתיב משותף שהשתנה	69cc8c2d5bb390c655b8da599d71abb741ecc386	100644	2234
+src/ffi/books.rs	שירותים וגישור	נתיב משותף שהשתנה	3dbb2dd43f1b1b84348ecfd75853e7984b1b5879	100644	21312
+src/ffi/error.rs	שירותים וגישור	זהה למקור	51900f222db712944cf52c62dc0a0884f52f395f	100644	1922
+src/ffi/extractors.rs	שירותים וגישור	נתיב משותף שהשתנה	ce901f59825c35853d50c1a577ef0d7f26cb453d	100644	12379
+src/ffi/leaves.rs	שירותים וגישור	נתיב משותף שהשתנה	903b4a2e41ecd2cfde5ee3e05870483d9aa77ea0	100644	18324
+src/ffi/library.rs	שירותים וגישור	נתיב משותף שהשתנה	40501e0d9434c39977f16042b5098f73b8b52a68	100644	1880
+src/ffi/mod.rs	שירותים וגישור	נתיב משותף שהשתנה	434ecab238aef014782af13c9e4e1308733e9f7b	100644	2481
+src/ffi/shelves.rs	שירותים וגישור	נתיב משותף שהשתנה	da75eabe05b603c98ce6cb48e206f46abf992725	100644	7666
+src/ffi/types.rs	מודלים וחוזים	נתיב משותף שהשתנה	a04569e9c88fb241855c91da9cec7bcf432985c6	100644	7921
+src/ffi/validation.rs	שירותים וגישור	זהה למקור	9f9dcf6c280a02da30bd38671da0eebb0d867dcc	100644	2274
+src/infrastructure/book_store.rs	מצב ובקרים	זהה למקור	88be305588acd9f60cec79e9b46f46a41c4e4474	100644	5190
+src/infrastructure/json_store.rs	מצב ובקרים	נתיב משותף שהשתנה	f53ca0c87fd91cf8138f9759a9ead88cc7398890	100644	5782
+src/infrastructure/migrations.rs	מימוש נוסף	נתיב משותף שהשתנה	eb5ba929dc5793171a3802927bfad47481715a09	100644	11615
+src/infrastructure/mod.rs	מימוש נוסף	נתיב משותף שהשתנה	508cb5f28fb83e0cc88fce04625acaa3908e5f3b	100644	170
+src/infrastructure/no_op_unit_of_work.rs	מימוש נוסף	נתיב משותף שהשתנה	001249e7f833d748f9416c241002d146b0255c75	100644	7269
+src/infrastructure/sqlite_book_store.rs	מצב ובקרים	נתיב משותף שהשתנה	61e1c108f656c4800f7a2fc740de9d428b6636d5	100644	13371
+src/infrastructure/sqlite_leaf_store.rs	מצב ובקרים	נתיב משותף שהשתנה	5f7b01a5576a6eced8a5fcab624069f103963763	100644	21171
+src/infrastructure/sqlite_shelf_store.rs	מצב ובקרים	נתיב משותף שהשתנה	0e31dea4644cb32b3c6189372a65133cdeacf3b8	100644	12430
+src/lib.rs	מימוש נוסף	נתיב משותף שהשתנה	4619091557b8a6e8b674c83a82be93f147c2274c	100644	311
+src/main.rs	מימוש נוסף	זהה למקור	6ac4baee964db5fc3ac39a8896e644373a58c408	100644	281
+src/pinkha.udl	מימוש נוסף	נתיב משותף שהשתנה	3af54cf4e1b02e5d9ae17481698e14994b9437d1	100644	22035
+swift-bindings/pinkhaFFI.h	מימוש נוסף	נתיב משותף שהשתנה	75216b04a1225125833bc5a038363c46f969cc05	100644	77468
+swift-bindings/pinkhaFFI.modulemap	אחר	זהה למקור	7de06be62ca975ba81e2c1dab1c3f5a3534e62c5	100644	128
+tests/e2e_block_ops.rs	בדיקות	נתיב משותף שהשתנה	9cd9e6b373798f47fe18faf806491cc4a7bc6a01	100644	11372
+tests/e2e_book.rs	בדיקות	נתיב משותף שהשתנה	49059229b2d444bc06e12e0a690a7c6266e7b64c	100644	15968
+tests/e2e_delete.rs	בדיקות	נתיב משותף שהשתנה	6016dfa50d2f6581762d8f1f08c20c65fa93b3ab	100644	5408
+tests/e2e_editor.rs	בדיקות	נתיב משותף שהשתנה	742c8d8a96bdbdfe97af58a8b0026afdb3e9ad33	100644	3485
+tests/e2e_leaves.rs	בדיקות	זהה למקור	f6897f344d117ed28901242f8e4e25cb488d4fe5	100644	4278
+tests/e2e_search.rs	בדיקות	זהה למקור	02b20a5a041b16f8a55020e9f395a3b356232eb4	100644	6428
+tests/integration_bear.rs	בדיקות	זהה למקור	f504f9c877c2b2736c26606e23b6c0d6e6522c33	100644	3424
+tests/integration_block_ops.rs	בדיקות	נתיב משותף שהשתנה	b711376d7254b684149a7d4831254c8c6ae467dc	100644	15716
+tests/integration_book.rs	בדיקות	נתיב משותף שהשתנה	8c57ca4c29a7c9411af0eb33b8a3cdc608145772	100644	23284
+tests/integration_craft.rs	בדיקות	זהה למקור	2aa65096286832da4a330cd72ae94040bae0b949	100644	2534
+tests/integration_db_doc_sync.rs	בדיקות	נתיב משותף שהשתנה	4aa30d8db3ec608c2854b362bdce372456b2fccc	100644	4956
+tests/integration_delete.rs	בדיקות	זהה למקור	810f73eb836fdfdce31fca33065c543abdad058d	100644	5204
+tests/integration_editor.rs	בדיקות	נתיב משותף שהשתנה	ef2b2733a80ebd828c6c153bfcb76b64a69ee87f	100644	2802
+tests/integration_ffi.rs	בדיקות	נתיב משותף שהשתנה	f238b77e6a9049afa7eb12447d6b75f3ee191494	100644	68487
+tests/integration_folder_store.rs	בדיקות	נתיב משותף שהשתנה	1b18b991399a4a023d68263729efc4e81bc4d765	100644	6457
+tests/integration_notion_mention_rewrite.rs	בדיקות	זהה למקור	4dce47a3e32b466572dbfea1e9ad80adbd88bf1c	100644	4142
+tests/integration_retry.rs	בדיקות	זהה למקור	e554ee8e35fb9b556f5c40ccf30263fea51d05f9	100644	3613
+tests/integration_search.rs	בדיקות	זהה למקור	6c3cbcd42103d3043d8a741ec9f850e3b1edaa87	100644	8095
+tests/integration_soft_delete.rs	בדיקות	נתיב משותף שהשתנה	2d7e94b6e7293cbd134f5113abb507c858d5dc95	100644	5885
+tests/integration_storage.rs	בדיקות	זהה למקור	7d0b3a2f2acbd94db09c358d28019ed8b953eb76	100644	2308
+utilities/docs/IMPORT-AUDIT.md	תיעוד וראיות	זהה למקור	33cad48445db14f314c5adf3a13ced57d4ee938d	100644	6242
+utilities/docs/SAFARI-TAB-GRID-RE.md	תיעוד וראיות	זהה למקור	b84224bbc54de588b0cca3887729355f6c834b3b	100644	18012
+utilities/docs/UI-AUDIT.md	תיעוד וראיות	נתיב משותף שהשתנה	f9d21b8b754ee5a799ad6df2c8a430dd46b2136e	100644	4912
+utilities/docs/VOCABULARY.md	תיעוד וראיות	זהה למקור	6b99cf5ec3bb7399b8de3dc4b5105fd1d6acd693	100644	9810
+utilities/documents/3a753881-3741-40b2-adc6-8631926d2a11.json	אחר	זהה למקור	627e0327b6a176ad35d0ec95c7f54d1ec7e7693d	100644	818
+utilities/documents/4b7a6752-2656-4fc5-bfdb-535aa13e2231.json	אחר	זהה למקור	398606631867022da6bf15fbbce7685ab499e8e1	100644	820
+utilities/documents/5633340b-4d73-4e32-92c6-756215b33928.json	אחר	זהה למקור	27e977f57688c21c6c7c06a639b1aa6d6f3b0648	100644	818
+utilities/documents/7dfc03ae-bcaa-4444-848f-7094cd84933f.json	אחר	זהה למקור	8a27abc3bfc1f3069cf0cb0d6d2a8a854962147c	100644	820
+utilities/documents/9ff94cf3-5c58-4eba-8057-728acb11fb06.json	אחר	זהה למקור	a438207a6961b9982290fb2dc3180f048bb7ecd0	100644	820
+utilities/scripts/hooks/pre-commit	בנייה וכלים	זהה למקור	9a942cead3e08a2a65b84ee1a7dfbb9f20f33bb8	100755	3348
+utilities/scripts/install-hooks.sh	בנייה וכלים	נתיב משותף שהשתנה	55875c5832c5a30fbf090f01beb01d4f4d82ea9f	100755	1582
+utilities/scripts/patch-app-icon.rb	בנייה וכלים	נתיב משותף שהשתנה	d726d4d02318d7870febf16b27082c8ceed717ea	100755	2952
+utilities/scripts/rename-to-leaf-book.py	בנייה וכלים	זהה למקור	de259be86d1fa70a2fcee86e8c874bb12806d4b1	100755	5836
+utilities/scripts/run-on-both.sh	בנייה וכלים	נתיב משותף שהשתנה	c677566763ef3835ebb66f4d0766a09f242eb31f	100755	5848
+utilities/scripts/run-on-device.sh	בנייה וכלים	נתיב משותף שהשתנה	5b911478346f7297a9d0c5c9dfba7c5dd5c9cfe4	100755	4547
+utilities/scripts/run-on-sim.sh	בנייה וכלים	נתיב משותף שהשתנה	ccf5f557a939240020ef6dec3c44bb9531cefba8	100755	5342
+utilities/scripts/setup-aliases.sh	בנייה וכלים	נתיב משותף שהשתנה	a300b7e169c1166806c298563ccf6231cc610278	100755	1979
+utilities/sessions/copy-past.md	תיעוד וראיות	זהה למקור	0e5b2b883c53560d19c50d314bf721a74391647e	100644	270975
