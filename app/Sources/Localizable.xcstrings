@@ -589,6 +589,17 @@
         }
       }
     },
+    "Already imported": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déjà importé"
+          }
+        }
+      }
+    },
     "Appearance": {
       "extractionState": "manual",
       "localizations": {
@@ -1419,6 +1430,17 @@
         }
       }
     },
+    "Clay": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Argile"
+          }
+        }
+      }
+    },
     "Clear": {
       "extractionState": "manual",
       "localizations": {
@@ -1631,6 +1653,17 @@
         }
       }
     },
+    "Comparing titles and content…": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparaison des titres et du contenu…"
+          }
+        }
+      }
+    },
     "Connect with Notion": {
       "extractionState": "manual",
       "localizations": {
@@ -1667,6 +1700,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "המרה לתוכן מוטמע"
+          }
+        }
+      }
+    },
+    "Copies are leaves or books with the same title **and** the same content. In each group, pick the one to keep; the others go to the Compost.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les copies sont des leaves ou des livres qui ont le même titre **et** le même contenu. Dans chaque groupe, choisis celle à garder ; les autres vont au Compost."
+          }
+        }
+      }
+    },
+    "Couldn't look for duplicates": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de chercher les doublons"
           }
         }
       }
@@ -2362,6 +2417,28 @@
         }
       }
     },
+    "Duplicates": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doublons"
+          }
+        }
+      }
+    },
+    "Edited %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifiée le %@"
+          }
+        }
+      }
+    },
     "Emoji": {
       "extractionState": "manual",
       "localizations": {
@@ -2496,6 +2573,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "משוב"
+          }
+        }
+      }
+    },
+    "Find duplicates": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trouver les doublons"
           }
         }
       }
@@ -3169,6 +3257,17 @@
         }
       }
     },
+    "Include this group": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inclure ce groupe"
+          }
+        }
+      }
+    },
     "Increase Brightness": {
       "extractionState": "manual",
       "localizations": {
@@ -3304,6 +3403,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "יישור טקסט לשני הצדדים"
+          }
+        }
+      }
+    },
+    "Keep": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garder"
+          }
+        }
+      }
+    },
+    "Kept": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gardée"
           }
         }
       }
@@ -3781,6 +3902,17 @@
         }
       }
     },
+    "Nearly the same": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presque identiques"
+          }
+        }
+      }
+    },
     "Nebula": {
       "extractionState": "manual",
       "localizations": {
@@ -4046,6 +4178,17 @@
         }
       }
     },
+    "No duplicates": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun doublon"
+          }
+        }
+      }
+    },
     "No entries for this day.": {
       "extractionState": "stale",
       "localizations": {
@@ -4139,6 +4282,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "לא נמצאו תוצאות עבור „%@”"
+          }
+        }
+      }
+    },
+    "No two leaves or books share both a title and their content.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune leaf ni aucun livre ne partagent à la fois un titre et un contenu."
           }
         }
       }
@@ -4256,6 +4410,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Notion"
+          }
+        }
+      }
+    },
+    "Notion origin": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Origine Notion"
           }
         }
       }
@@ -4416,6 +4581,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "מופעל (ברירת המחדל): הסמן והבחירה משתמשים בצבע ההדגשה. כבוי: לבן, בסגנון Notion."
+          }
+        }
+      }
+    },
+    "On a shelf": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sur une étagère"
           }
         }
       }
@@ -4602,6 +4778,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "נייר"
+          }
+        }
+      }
+    },
+    "Part of your selection was imported before (^[%lld item](inflect: true)). Update it with its Notion content, or import only what is new? Shelf, pin and order are kept either way.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une partie de la sélection a déjà été importée (^[%lld élément](inflect: true)). La mettre à jour avec le contenu de Notion, ou n'importer que les nouveautés ? L'étagère, l'épingle et l'ordre sont gardés dans les deux cas."
           }
         }
       }
@@ -5275,6 +5462,17 @@
         }
       }
     },
+    "Same title, but a few blocks differ — a word changed, a link added. Left out unless you include them: open each one to compare.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Même titre, mais quelques blocs diffèrent : un mot changé, un lien ajouté. Laissés de côté sauf si tu les inclus : ouvre chacun pour comparer."
+          }
+        }
+      }
+    },
     "Save": {
       "extractionState": "manual",
       "localizations": {
@@ -5410,6 +5608,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "בחירה"
+          }
+        }
+      }
+    },
+    "Send ^[%lld copy](inflect: true) to the Compost": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer ^[%lld copie](inflect: true) au Compost"
+          }
+        }
+      }
+    },
+    "Send ^[%lld copy](inflect: true) to the Compost?": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer ^[%lld copie](inflect: true) au Compost ?"
+          }
+        }
+      }
+    },
+    "Send to Compost": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer au Compost"
+          }
+        }
+      }
+    },
+    "Sent to Compost": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyée au Compost"
           }
         }
       }
@@ -5553,6 +5795,17 @@
         }
       }
     },
+    "Skip them": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les ignorer"
+          }
+        }
+      }
+    },
     "Sort by": {
       "extractionState": "manual",
       "localizations": {
@@ -5635,6 +5888,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "סגנון"
+          }
+        }
+      }
+    },
+    "Sub-page": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sous-page"
           }
         }
       }
@@ -6028,6 +6292,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "טקסט…"
+          }
+        }
+      }
+    },
+    "The copy you kept in each group stays where it is. The others can be restored from the Compost.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La copie gardée dans chaque groupe reste où elle est. Les autres pourront être restaurées depuis le Compost."
           }
         }
       }
@@ -6566,6 +6841,17 @@
         }
       }
     },
+    "Update from Notion": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre à jour depuis Notion"
+          }
+        }
+      }
+    },
     "Updated": {
       "extractionState": "manual",
       "localizations": {
@@ -6734,6 +7020,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "^[דף %@](inflect: true)"
+          }
+        }
+      }
+    },
+    "^[%lld block](inflect: true) differ from the first copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diffère de la première copie : ^[%lld bloc](inflect: true)"
+          }
+        }
+      }
+    },
+    "^[%lld copy](inflect: true)": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "^[%lld copie](inflect: true)"
+          }
+        }
+      }
+    },
+    "^[%lld copy](inflect: true) sent to the Compost.": {
+      "extractionState": "manual",
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyé au Compost : ^[%lld copie](inflect: true)."
           }
         }
       }

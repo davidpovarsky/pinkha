@@ -985,6 +985,7 @@ fn import_from_notion_with_empty_token_or_book_id_does_not_panic() {
         "invalid_token".to_string(),
         "00000000-0000-0000-0000-000000000000".to_string(),
         None,
+        true,
     );
     assert!(result.is_err());
 }
@@ -994,7 +995,7 @@ fn import_from_notion_token_too_large_fails() {
     let a = api();
     let huge = "a".repeat(70 * 1024);
     let err = a
-        .import_from_notion(huge, "db".to_string(), None)
+        .import_from_notion(huge, "db".to_string(), None, true)
         .unwrap_err();
     assert!(matches!(err, PinkhaError::InvalidOperation { .. }));
 }
@@ -1004,7 +1005,7 @@ fn import_from_notion_book_id_too_large_fails() {
     let a = api();
     let huge = "a".repeat(70 * 1024);
     let err = a
-        .import_from_notion("tok".to_string(), huge, None)
+        .import_from_notion("tok".to_string(), huge, None, true)
         .unwrap_err();
     assert!(matches!(err, PinkhaError::InvalidOperation { .. }));
 }
@@ -2462,4 +2463,308 @@ fn snapshot_library_refuses_to_keep_nothing() {
             .is_err(),
         "garder zéro instantané n'est pas une sauvegarde"
     );
+}
+
+// ── Census, inspection and in-app restore (PRO-146) ─────────────────────────
+
+fn temp_dir(tag: &str) -> std::path::PathBuf {
+    std::env::temp_dir().join(format!("pinkha_{tag}_{}", Uuid::new_v4()))
+}
+
+fn remove_db(path: &str) {
+    for suffix in ["", "-wal", "-shm"] {
+        let _ = std::fs::remove_file(format!("{path}{suffix}"));
+    }
+}
+
+#[test]
+fn library_census_counts_live_items_and_compost_apart() {
+    let api = api();
+    let gardee = api.create_leaf("kept".to_string()).expect("leaf");
+    let jetee = api.create_leaf("discarded".to_string()).expect("leaf");
+    api.create_book("Book".to_string()).expect("book");
+    api.create_shelf("Shelf".to_string(), None).expect("shelf");
+    api.delete_leaf(jetee).expect("compost");
+    let _ = gardee;
+
+    let c = api.library_census().expect("census");
+    assert_eq!(c.live_leaves, 1);
+    assert_eq!(c.composted_leaves, 1);
+    assert_eq!(c.live_books, 1);
+    assert_eq!(c.live_shelves, 1);
+}
+
+#[test]
+fn inspect_snapshot_reports_what_a_snapshot_holds() {
+    let dir = temp_dir("inspect");
+    let api = api();
+    api.create_leaf("one".to_string()).expect("leaf");
+    api.create_leaf("two".to_string()).expect("leaf");
+    let snap = api
+        .snapshot_library(dir.to_string_lossy().into_owned(), 3)
+        .expect("snapshot");
+
+    let c = api.inspect_snapshot(snap).expect("inspect");
+    assert_eq!(c.live_leaves, 2);
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
+#[test]
+fn restore_library_swaps_the_content_and_keeps_a_safety_copy() {
+    let (dir, safety) = (temp_dir("restore_src"), temp_dir("restore_safety"));
+
+    // The library worth having: two leaves and a book.
+    let source = api();
+    source.create_leaf("first".to_string()).expect("leaf");
+    source.create_leaf("second".to_string()).expect("leaf");
+    source
+        .create_book("Reading list".to_string())
+        .expect("book");
+    let snap = source
+        .snapshot_library(dir.to_string_lossy().into_owned(), 3)
+        .expect("snapshot");
+
+    // The device after a wipe: one leaf written since.
+    let live_path = rand_path();
+    let live = PinkhaApi::new(live_path.clone()).expect("live api");
+    live.create_leaf("written after the wipe".to_string())
+        .expect("leaf");
+
+    let out = live
+        .restore_library(snap, safety.to_string_lossy().into_owned())
+        .expect("restore");
+    assert_eq!(out.census.live_leaves, 2);
+    assert_eq!(out.census.live_books, 1);
+
+    // The book store has its own connection: it must see the restored book
+    // without the api being reopened.
+    let books = live.list_books().expect("books");
+    assert_eq!(books.len(), 1);
+    assert_eq!(books[0].title_plain, "Reading list");
+
+    // The library as it was just before is kept, and holds that one leaf.
+    let kept = live
+        .inspect_snapshot(out.safety_copy_path.clone())
+        .expect("safety copy readable");
+    assert_eq!(kept.live_leaves, 1);
+
+    // And the restore can be undone the same way it was done.
+    let undone = live
+        .restore_library(out.safety_copy_path, safety.to_string_lossy().into_owned())
+        .expect("undo");
+    assert_eq!(undone.census.live_leaves, 1);
+    assert_eq!(undone.census.live_books, 0);
+
+    // Survives a reopen: the restore went to disk, not to a cache.
+    drop(live);
+    let reopened = PinkhaApi::new(live_path.clone()).expect("reopen");
+    assert_eq!(reopened.library_census().expect("census").live_leaves, 1);
+
+    remove_db(&live_path);
+    let _ = std::fs::remove_dir_all(&dir);
+    let _ = std::fs::remove_dir_all(&safety);
+}
+
+#[test]
+fn restore_library_refuses_a_bad_file_and_writes_nothing() {
+    let safety = temp_dir("refuse_safety");
+    let bad = std::env::temp_dir().join(format!("pinkha-bad-{}.db", Uuid::new_v4()));
+    std::fs::write(&bad, b"not a database").expect("write");
+
+    let live = api();
+    live.create_leaf("untouched".to_string()).expect("leaf");
+    let err = live.restore_library(
+        bad.to_string_lossy().into_owned(),
+        safety.to_string_lossy().into_owned(),
+    );
+    assert!(matches!(err, Err(PinkhaError::InvalidOperation { .. })));
+    assert_eq!(live.library_census().expect("census").live_leaves, 1);
+    // Vetting comes first: a refused restore leaves no safety copy behind.
+    assert!(!safety.exists(), "nothing should have been written");
+    let _ = std::fs::remove_file(&bad);
+}
+
+/// After a wipe, automatic snapshots keep coming — valid, recent and empty.
+/// The rotation must never push the last snapshot with content out.
+#[test]
+fn snapshot_rotation_never_drops_the_last_snapshot_with_content() {
+    let dir = temp_dir("rotation_guard");
+    let d = || dir.to_string_lossy().into_owned();
+    let api = api();
+    let leaf = api.create_leaf("the only copy".to_string()).expect("leaf");
+    let healthy = api.snapshot_library(d(), 2).expect("healthy snapshot");
+
+    // The wipe, then three empty snapshots: enough to rotate it out.
+    api.delete_leaf(leaf).expect("wipe");
+    for _ in 0..3 {
+        std::thread::sleep(std::time::Duration::from_millis(1100));
+        api.snapshot_library(d(), 2).expect("empty snapshot");
+    }
+
+    let remaining = api.list_snapshots(d()).expect("list");
+    let healthy_name = std::path::Path::new(&healthy)
+        .file_name()
+        .expect("name")
+        .to_string_lossy()
+        .into_owned();
+    assert!(
+        remaining.contains(&healthy_name),
+        "the last snapshot with content must survive: {remaining:?}"
+    );
+    // The two newest plus the spared one — the rule bends, it does not vanish.
+    assert_eq!(remaining.len(), 3);
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
+// ── Demo library (App Store screenshots) ────────────────────────────────────
+
+#[test]
+fn seed_demo_library_fills_an_empty_library() {
+    let api = api();
+    let demo = api.seed_demo_library().expect("seed");
+
+    let c = api.library_census().expect("census");
+    // 6 standalone leaves + 4 bound to the reading list.
+    assert_eq!(c.live_leaves, 10);
+    assert_eq!(c.live_books, 1);
+    assert_eq!(c.live_shelves, 3);
+    assert_eq!(c.composted_leaves, 0);
+
+    let snapshot = api.library_snapshot().expect("snapshot");
+    let showcase = snapshot
+        .all_leaves
+        .iter()
+        .find(|l| l.id == demo.showcase_leaf_id)
+        .expect("showcase leaf listed");
+    assert!(showcase.cover.is_some(), "the showcase leaf has a cover");
+    assert!(showcase.icon.is_some(), "the showcase leaf has an icon");
+    assert!(showcase.pinned_at.is_some(), "the showcase leaf is pinned");
+    assert!(snapshot.books.iter().any(|b| b.id == demo.showcase_book_id));
+
+    // The reading list's rows carry their titles, not "Untitled".
+    let book = api.get_book_json(demo.showcase_book_id).expect("book");
+    assert!(
+        book.contains("Piranesi"),
+        "the book rows carry their titles"
+    );
+    assert!(
+        book.contains("Susanna Clarke"),
+        "the author column is filled"
+    );
+}
+
+#[test]
+fn seed_demo_library_refuses_a_library_that_holds_anything() {
+    let api = api();
+    api.create_leaf("Mine".to_string()).expect("leaf");
+    assert!(api.seed_demo_library().is_err());
+    // Nothing was added next to the existing leaf.
+    assert_eq!(api.library_census().expect("census").live_leaves, 1);
+}
+
+// ── PRO-235 : « déjà importé ? », posé avant d'importer ─────────────────────
+
+/// The pre-check answers for pages (leaves) and databases (books), in every
+/// form Notion hands ids out, and returns them exactly as they were given so
+/// the app can match them back to the user's selection.
+#[test]
+fn notion_already_imported_finds_leaves_and_books_in_any_form() {
+    use pinkha::application::book_repository::BookRepository;
+    use pinkha::application::repository::LeafRepository;
+    use pinkha::domain::book::Book;
+    use pinkha::domain::leaf::{InlineText, Leaf};
+    use pinkha::infrastructure::sqlite_book_store::SqliteBookStore;
+    use pinkha::infrastructure::sqlite_leaf_store::SqliteLeafStore;
+
+    let path = rand_path();
+    let title = |s: &str| {
+        vec![InlineText {
+            content: s.to_string(),
+            styles: vec![],
+        }]
+    };
+    {
+        let docs = SqliteLeafStore::new(&path).unwrap();
+        let mut leaf = Leaf::new(title("Page importée"));
+        leaf.notion_id = Some("0123456789abcdef0123456789abcdef".into());
+        docs.save(&leaf).unwrap();
+
+        let dbs = SqliteBookStore::new(&path).unwrap();
+        let mut book = Book::new(title("Base importée"), vec![]);
+        book.notion_id = Some("fedcba9876543210fedcba9876543210".into());
+        dbs.save(&book).unwrap();
+    }
+
+    let a = PinkhaApi::new(path.clone()).unwrap();
+    let page_dashed = "01234567-89ab-cdef-0123-456789abcdef".to_string();
+    let book_url =
+        "https://www.notion.so/team/Base-fedcba9876543210fedcba9876543210?v=1".to_string();
+    let unknown = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa".to_string();
+
+    let found = a
+        .notion_already_imported(vec![page_dashed.clone(), book_url.clone(), unknown])
+        .unwrap();
+    assert_eq!(found, vec![page_dashed, book_url]);
+}
+
+#[test]
+fn notion_already_imported_is_empty_on_a_fresh_library() {
+    let a = api();
+    let found = a
+        .notion_already_imported(vec!["0123456789abcdef0123456789abcdef".to_string()])
+        .unwrap();
+    assert!(found.is_empty());
+}
+
+// ── PRO-236 : les doublons des anciens réimports ────────────────────────────
+
+/// Through the real API: two leaves with the same title and the same text
+/// are found; a third with the same title and other text is not; resolving
+/// sends the copy to the Compost and keeps the other.
+#[test]
+fn duplicates_are_found_by_title_and_content_then_composted() {
+    let a = api();
+    let make = |title: &str, body: &str| {
+        let id = a.create_leaf(title.to_string()).expect("create");
+        a.add_block(id.clone(), text_block_json(body))
+            .expect("block");
+        id
+    };
+    let first = make("Lisbonne", "Cinq jours, pas de voiture.");
+    let second = make("Lisbonne", "Cinq jours, pas de voiture.");
+    let other = make("Lisbonne", "Un autre texte.");
+
+    let report = a.find_duplicates().expect("find");
+    assert_eq!(report.leaves.len(), 1, "same title, other text: not a copy");
+    let ids: Vec<String> = report.leaves[0]
+        .members
+        .iter()
+        .map(|m| m.id.clone())
+        .collect();
+    assert_eq!(ids.len(), 2);
+    assert!(ids.contains(&first) && ids.contains(&second) && !ids.contains(&other));
+
+    let keep = ids[0].clone();
+    let discard = ids[1].clone();
+    let out = a
+        .resolve_duplicate_leaves(keep.clone(), vec![discard.clone()])
+        .expect("resolve");
+    assert_eq!(out.affected, 1);
+    assert!(a.find_duplicates().unwrap().leaves.is_empty());
+    assert!(a.get_leaf_json(keep).is_ok());
+    assert!(
+        a.get_leaf_json(discard).is_err(),
+        "the copy went to the Compost"
+    );
+}
+
+#[test]
+fn resolving_duplicates_refuses_a_leaf_that_is_not_a_copy() {
+    let a = api();
+    let x = a.create_leaf("Journal".to_string()).unwrap();
+    a.add_block(x.clone(), text_block_json("Lundi")).unwrap();
+    let y = a.create_leaf("Journal".to_string()).unwrap();
+    a.add_block(y.clone(), text_block_json("Mardi")).unwrap();
+    assert!(a.resolve_duplicate_leaves(x, vec![y.clone()]).is_err());
+    assert!(a.get_leaf_json(y).is_ok(), "nothing was composted");
 }

@@ -10,6 +10,7 @@
 //! - [`extractors`] — Notion / Bear / Craft import endpoints
 
 mod books;
+mod demo;
 mod error;
 mod extractors;
 mod leaves;
@@ -20,9 +21,10 @@ mod validation;
 
 pub use error::PinkhaError;
 pub use types::{
-    BlockSearchHitFfi, BookMetaFfi, BulkOutcomeFfi, ImportResultFfi, LeafMetaFfi,
-    LibrarySnapshotFfi, NotionDatabaseSummaryFfi, NotionPageSummaryFfi, ShelfMetaFfi,
-    SuperSearchResultsFfi,
+    BlockSearchHitFfi, BookMetaFfi, BulkOutcomeFfi, DemoLibraryFfi, DuplicateGroupFfi,
+    DuplicateMemberFfi, DuplicateReportFfi, ImportResultFfi, LeafMetaFfi, LibraryCensusFfi,
+    LibrarySnapshotFfi, NotionDatabaseSummaryFfi, NotionPageSummaryFfi, RestoreOutcomeFfi,
+    ShelfMetaFfi, SuperSearchResultsFfi,
 };
 
 use uuid::Uuid;

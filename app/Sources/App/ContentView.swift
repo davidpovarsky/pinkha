@@ -194,6 +194,8 @@ struct ContentView: View {
                     onNewBook: { composer.openNewBook() },
                     onNewShelf: { composer.openNewShelf() },
                     onShowTrash: { composer.showingTrash = true },
+                    onShowBackup: { composer.showingBackup = true },
+                    onShowDuplicates: { composer.showingDuplicates = true },
                     onDeleteAll: { composer.showingDeleteAllConfirm = true },
                     hasItemsForDeleteAll: !store.items.isEmpty,
                     onImportNotion: { composer.showingNotionImport = true },
@@ -231,7 +233,70 @@ struct ContentView: View {
             .userActivity("com.itorah.chavrusanotes.library") { activity in
                 activity.title = "ChavrusaNotes Library"
             }
+            // Bibliothèque disparue depuis le lancement précédent (PRO-146) :
+            // le dire, et proposer la restauration, plutôt que de laisser
+            // l'utilisateur devant une bibliothèque vide sans explication.
+            //
+            // Par `.task` et non directement depuis le verdict : `connect()`
+            // tourne dans `onAppear`, et présenter quelque chose depuis ce
+            // tour-là rouvre la récursion de mise à jour documentée dans
+            // CLAUDE.md. `.task` s'exécute sur un tour de boucle neuf.
+            .task {
+                if case .libraryVanished(let previous) = store.launchVerdict {
+                    vanishedSince = previous
+                }
+                await openScreenshotScreen()
+            }
+            .alert(
+                "Your library is empty",
+                isPresented: Binding(get: { vanishedSince != nil }, set: { if !$0 { vanishedSince = nil } }),
+                presenting: vanishedSince
+            ) { _ in
+                Button("Choose a snapshot") { composer.showingBackup = true }
+                Button("Not now", role: .cancel) {}
+            } message: { previous in
+                Text("At its last launch on \(previous.date.formatted(date: .abbreviated, time: .shortened)), ChavrusaNotes held \(previous.liveLeaves) leaves and \(previous.liveBooks) books. Your snapshots can bring them back.")
+            }
     }
+
+    /// The screen an App Store screenshot shows, named by `--screen <name>`
+    /// next to `--store-screenshots` (PRO-164). A launch argument rather
+    /// than a URL: `simctl openurl` raises a system confirmation that ends
+    /// up in the screenshot (lesson from ONT's `captures.sh`).
+    ///
+    /// Through `.task`, like the alert above: navigating from `onAppear`
+    /// reopens the update recursion documented in CLAUDE.md.
+    private func openScreenshotScreen() async {
+        switch screenshotScreen {
+        case "leaf":
+            // After the splash : `LibraryView` consumes `pendingOpenLeaf`
+            // through `onChange`, which a value set before it exists never
+            // fires.
+            try? await Task.sleep(for: .seconds(1.5))
+            composer.pendingOpenLeaf = store.demoLibrary?.showcaseLeafId
+        case "book":
+            composer.selectedTab = .books
+        default:
+            break
+        }
+    }
+
+    /// The `--screen` value, under `--store-screenshots` only.
+    private var screenshotScreen: String? {
+        let args = ProcessInfo.processInfo.arguments
+        guard args.contains("--store-screenshots"),
+              let i = args.firstIndex(of: "--screen"), i + 1 < args.count
+        else { return nil }
+        return args[i + 1]
+    }
+
+    /// The demo book the Books tab opens for the `book` screenshot.
+    private var screenshotBookId: String? {
+        screenshotScreen == "book" ? store.demoLibrary?.showcaseBookId : nil
+    }
+
+    /// Relevé du lancement précédent quand la bibliothèque a disparu depuis.
+    @State private var vanishedSince: LaunchRecord?
 
     /// Whether the CreateBubble should render in the current context.
     /// Returns false when the user has the "Hide outside Library root"
@@ -286,7 +351,7 @@ struct ContentView: View {
             }
             Tab("Books", systemImage: "book.fill",
                 value: Composer.TabKind.books) {
-                BooksHomeView(store: store)
+                BooksHomeView(store: store, openOnAppear: screenshotBookId)
             }
             Tab("תורה", systemImage: "books.vertical",
                 value: Composer.TabKind.torah) {
@@ -398,6 +463,14 @@ private struct ContentSheets: ViewModifier {
             .sheet(isPresented: $composer.showingCreateLeaf) { createDocSheet }
             .sheet(isPresented: $composer.showingTrash) {
                 TrashView().environment(store)
+            }
+            .sheet(isPresented: $composer.showingBackup) {
+                BackupView().environment(store)
+            }
+            // Explicit `.environment(store)`, as for Backup: an iOS 26 sheet
+            // doesn't reliably inherit the presenter's environment.
+            .sheet(isPresented: $composer.showingDuplicates) {
+                DuplicatesView().environment(store)
             }
             .fullScreenCover(isPresented: $composer.showingAllLeaves) {
                 AllLeavesSwitcher(store: store) { leafId in

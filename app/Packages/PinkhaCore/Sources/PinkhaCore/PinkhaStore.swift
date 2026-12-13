@@ -32,6 +32,16 @@ public final class PinkhaStore {
     /// items / sync events can flip this.
     public var hasInboxNotification: Bool = false
 
+    /// Ce que le relevé du lancement a conclu. Quand la bibliothèque a
+    /// disparu depuis le lancement précédent, l'interface propose de
+    /// restaurer un instantané au lieu de laisser l'utilisateur devant une
+    /// bibliothèque vide sans explication.
+    public var launchVerdict: LaunchVerdict?
+
+    /// What the demo library created, under `--store-screenshots` only —
+    /// the screenshots open its showcase leaf.
+    public var demoLibrary: DemoLibraryFfi?
+
     @ObservationIgnored public private(set) var api: PinkhaApi?
     /// Exact database opened by `api`. Extension packages use this path to
     /// create isolated tables in the same snapshot without crossing the FFI.
@@ -60,7 +70,11 @@ public final class PinkhaStore {
         tryCatch(into: &errorMessage) {
             // UI-test modes: ephemeral DB for reproducibility.
             let args = ProcessInfo.processInfo.arguments
+            // `--store-screenshots` too: the App Store screenshots run on an
+            // ephemeral database filled with invented content, never on the
+            // author's library (PRO-164, `utilities/scripts/captures.sh`).
             let isUITest = args.contains("--ui-test-data") || args.contains("--ui-test-clean")
+                || args.contains("--store-screenshots")
             // Application Support, not Documents — the database holds every
             // note in plaintext and Documents is exposed in the Files app by
             // `UIFileSharingEnabled`. `databasePath()` also relocates a
@@ -68,11 +82,23 @@ public final class PinkhaStore {
             let path = isUITest
                 ? try DatabaseLocation.ephemeralDatabasePath()
                 : try DatabaseLocation.databasePath()
+            // Mesurer le disque AVANT d'ouvrir la base : l'ouverture recrée
+            // un fichier vide et effacerait l'indice qu'on cherche (PRO-146).
+            // Pas sous test d'interface : une base éphémère n'a pas d'histoire.
+            let dir = URL(fileURLWithPath: path).deletingLastPathComponent()
+            let disk = isUITest ? nil : LaunchCensus.measureDisk(in: dir)
             api = try PinkhaApi(dbPath: path)
             activeDatabasePath = path
+            if let disk, let api {
+                launchVerdict = LaunchCensus.record(
+                    api: api, disk: disk, containerID: LaunchCensus.containerID(in: dir))
+            }
             if args.contains("--ui-test-data") {
                 _ = try api?.createLeaf(title: "Seeded Leaf 2")
                 _ = try api?.createLeaf(title: "Seeded Leaf 1")
+            }
+            if args.contains("--store-screenshots") {
+                demoLibrary = try api?.seedDemoLibrary()
             }
             // --ui-test-clean: empty ephemeral DB, ideal for testing the empty state.
         }
