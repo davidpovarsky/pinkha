@@ -10,7 +10,7 @@ let package = Package(
         .library(name: "PinkhaTorahUI", targets: ["PinkhaTorahUI"])
     ],
     dependencies: [
-        .package(url: "https://github.com/davidpovarsky/TorahInspectorKit.git", exact: "0.1.0")
+        .package(url: "https://github.com/davidpovarsky/TorahInspectorKit.git", revision: "dca6d251c1d54a96d2275b8e51eb0420d8275a56")
     ],
     targets: [
         .systemLibrary(name: "CSQLite", path: "Sources/CSQLite"),

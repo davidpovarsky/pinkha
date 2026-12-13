@@ -323,7 +323,7 @@ struct TorahKnowledgeHierarchyTests {
 
     // MARK: - Fetch Section Text via TorahWorkspace
 
-    @Test func fetchSectionTextLoadsFullSection() async throws {
+    @Test @MainActor func fetchSectionTextLoadsFullSection() async throws {
         let (directory, path) = try temporaryDatabase()
         defer { try? FileManager.default.removeItem(at: directory) }
 
