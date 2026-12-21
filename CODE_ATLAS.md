@@ -1,5 +1,54 @@
 # Pinkha · ליבת Rust ולקוח Apple
 
+<!-- code-atlas-live-sync-20261221 -->
+## קטלוג חי לענף הנוכחי (`master`)
+
+- **מאגר:** `davidpovarsky/pinkha` · **ענף:** `master` · **בסיס מסונכרן:** `b0e755ae4784` · **תאריך סנכרון:** `2026-12-21`
+- **סה״כ נתיבים במעקב (אחרי ניקיון):** `334` · **תיקיות קוד:** `51`
+- **קבצי הקטלוג החי:** [תיקיות מימוש](.github/code-atlas/current/MODULES.md) · [עץ מלא](.github/code-atlas/current/TREE.txt) · [מפתח נתיבים](.github/code-atlas/current/paths.tsv) · [הצהרות קוד](.github/code-atlas/current/symbols.tsv)
+- **כללי נקיות וראיות:** [`EVIDENCE_ARCHIVE.md`](EVIDENCE_ARCHIVE.md) · [`.github/workflows/evidence-hygiene-guard.yml`](.github/workflows/evidence-hygiene-guard.yml)
+
+### עץ ברמה העליונה (master)
+
+```text
+  .github/  (8)
+  .gitignore
+  AGENTS.md
+  CLAUDE.md
+  CODE_ATLAS.md
+  Cargo.lock
+  Cargo.toml
+  EVIDENCE_ARCHIVE.md
+  Gemfile
+  Gemfile.lock
+  PROJECT_BOARD.md
+  README.md
+  app/  (168)
+  build-xcframework.sh
+  build.rs
+  crates/  (27)
+  fastlane/  (6)
+  scripts/  (1)
+  src/  (71)
+  swift-bindings/  (2)
+  tests/  (20)
+  utilities/  (18)
+```
+
+### התפלגות נתיבים (master)
+
+| סוג משוער | כמות | דוגמאות |
+|---|---:|---|
+| מימוש | 139 | `app/Packages/PinkhaComposer/Sources/PinkhaComposer/Composer.swift` · `app/Packages/PinkhaComposer/Sources/PinkhaComposer/StandaloneStyle.swift` |
+| בדיקות | 63 | `app/Tests/Integration/BlockHierarchyTests.swift` · `app/Tests/Integration/BlockOpsTests.swift` |
+| מסכים וממשק | 43 | `app/Packages/PinkhaCore/Sources/PinkhaCore/SettingsView.swift` · `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/CoverImageView.swift` |
+| משאבים ונכסים | 32 | `.gitignore` · `Cargo.lock` |
+| בנייה וכלים | 24 | `.github/dependabot.yml` · `.github/workflows/appstore.yml` |
+| תיעוד | 15 | `AGENTS.md` · `CLAUDE.md` |
+| שירותים וליבה | 14 | `app/Packages/PinkhaCore/Sources/PinkhaCore/PinkhaStore.swift` · `app/Packages/PinkhaFFI/Sources/PinkhaFFI/PinkhaApi+Typed.swift` |
+| מודלים וחוזים | 4 | `src/extractors/bear/schema.rs` · `src/extractors/craft/schema.rs` |
+<!-- /code-atlas-live-sync-20261221 -->
+
 [תיקיות מימוש](.github/code-atlas/MODULES.md) · [עץ מלא](.github/code-atlas/TREE.txt) · [מפתח נתיבים](.github/code-atlas/paths.tsv) · [הצהרות נבחרות](.github/code-atlas/symbols.tsv)
 
 **בחירת גרסה** · המדריך להלן מתייחס לענף ברירת המחדל `master`. לפני עריכה השוו את ענף העבודה ואת מזהה הגרסה. המפה מתעדת את מבנה הפרויקט ואינה מעניקה הרשאות כתיבה.
