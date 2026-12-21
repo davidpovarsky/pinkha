@@ -1,0 +1,509 @@
+path	size	category
+.github/dependabot.yml	1829	בנייה וכלים
+.github/scripts/asc.py	10344	בנייה וכלים
+.github/scripts/beta.py	11017	בנייה וכלים
+.github/scripts/bibliotheque.py	14138	בנייה וכלים
+.github/scripts/epreuves.py	30613	בנייה וכלים
+.github/scripts/exigences.txt	331	בנייה וכלים
+.github/scripts/fiche.py	19283	בנייה וכלים
+.github/scripts/soumettre.py	19582	בנייה וכלים
+.github/scripts/version_libre.py	5365	בנייה וכלים
+.github/workflows/appstore.yml	4929	בנייה וכלים
+.github/workflows/branch-policy.yml	5669	בנייה וכלים
+.github/workflows/build-ipa.yml	7167	בנייה וכלים
+.github/workflows/ci.yml	18264	בנייה וכלים
+.github/workflows/evidence-hygiene-guard.yml	3799	בנייה וכלים
+.github/workflows/fiche.yml	2743	בנייה וכלים
+.github/workflows/livraison.yml	23942	בנייה וכלים
+.github/workflows/testflight.yml	25183	בנייה וכלים
+.github/workflows/torah-ci.yml	10310	בנייה וכלים
+.github/workflows/torah-provider-smoke.yml	1249	בנייה וכלים
+.gitignore	2225	משאבים ונכסים
+.mcp.json	112	משאבים ונכסים
+AGENTS.md	8335	תיעוד
+CLAUDE.md	91557	תיעוד
+Cargo.lock	51305	משאבים ונכסים
+Cargo.toml	1127	בנייה וכלים
+EVIDENCE_ARCHIVE.md	1256	תיעוד
+Gemfile	688	משאבים ונכסים
+Gemfile.lock	6575	משאבים ונכסים
+PROJECT_AGENT_GUIDANCE.md	1333	תיעוד
+README.md	18640	תיעוד
+app/Captures/ipad-13/01-library.png	313112	משאבים ונכסים
+app/Captures/ipad-13/02-leaf.png	1180386	משאבים ונכסים
+app/Captures/ipad-13/03-book.png	320674	משאבים ונכסים
+app/Captures/iphone-6.9/01-library.png	592657	משאבים ונכסים
+app/Captures/iphone-6.9/02-leaf.png	1249528	משאבים ונכסים
+app/Captures/iphone-6.9/03-book.png	420707	משאבים ונכסים
+app/Captures/vitrine-app-store/composer.py	12311	שירותים וליבה
+app/Captures/vitrine-app-store/en-tete-3840x1646.png	785719	שירותים וליבה
+app/Captures/vitrine-app-store/polices/Fraunces-Italic.ttf	414904	שירותים וליבה
+app/Captures/vitrine-app-store/polices/Fraunces.ttf	360440	שירותים וליבה
+app/Captures/vitrine-app-store/polices/OFL-Fraunces.txt	4391	תיעוד
+app/Captures/vitrine-app-store/recherche-3840x2560.png	855784	שירותים וליבה
+app/Config/Secrets.xcconfig.example	2244	משאבים ונכסים
+app/Config/iTorahSigning.md	1755	תיעוד
+app/Extensions/Share/ChavrusaNotesShare.entitlements	350	בנייה וכלים
+app/Extensions/Share/Info.plist	1161	בנייה וכלים
+app/Extensions/Share/ShareViewController.swift	2517	מסכים וממשק
+app/Extensions/Widgets/ChavrusaNotesWidgets.entitlements	350	בנייה וכלים
+app/Extensions/Widgets/ChavrusaNotesWidgets.swift	3556	מימוש
+app/Extensions/Widgets/Info.plist	801	בנייה וכלים
+app/Packages/PinkhaComposer/Package.resolved	392	משאבים ונכסים
+app/Packages/PinkhaComposer/Package.swift	1086	בנייה וכלים
+app/Packages/PinkhaComposer/Sources/PinkhaComposer/Composer.swift	7776	מימוש
+app/Packages/PinkhaComposer/Sources/PinkhaComposer/StandaloneStyle.swift	2125	מימוש
+app/Packages/PinkhaCore/Package.resolved	392	משאבים ונכסים
+app/Packages/PinkhaCore/Package.swift	1089	בנייה וכלים
+app/Packages/PinkhaCore/Sources/PinkhaCore/AppSettings.swift	42725	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/BackupView.swift	16368	מסכים וממשק
+app/Packages/PinkhaCore/Sources/PinkhaCore/Color+Hex.swift	1037	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/CoverBackup.swift	7155	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/CoversDirectory.swift	1851	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/DatabaseLocation.swift	6056	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/Haptic.swift	4987	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/ISO8601DateFormatter+FullRfc.swift	1903	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/Keychain.swift	3217	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/LaunchCensus.swift	12679	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/LibraryExport.swift	5217	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/LibrarySnapshots.swift	8901	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/Observability.swift	8073	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/PinkhaStore.swift	22965	שירותים וליבה
+app/Packages/PinkhaCore/Sources/PinkhaCore/ReaderMode.swift	10645	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/Resilience.swift	3047	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/SettingsView.swift	12474	מסכים וממשק
+app/Packages/PinkhaCore/Sources/PinkhaCore/SnapshotCatalog.swift	4479	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit/KeyboardSwipeDismiss.swift	7775	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit/SafariSwitcher.swift	38274	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit/ShareSheet.swift	1428	מסכים וממשק
+app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit/TabSnapshotCache.swift	4129	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit/UIKitContextMenu.swift	6194	מימוש
+app/Packages/PinkhaCore/Sources/PinkhaCore/WorkspaceItem.swift	1416	מימוש
+app/Packages/PinkhaDesignSystem/Package.resolved	392	משאבים ונכסים
+app/Packages/PinkhaDesignSystem/Package.swift	951	בנייה וכלים
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog/DSCatalog+Accents.swift	1291	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog/DSCatalog+Buttons.swift	2325	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog/DSCatalog+Colors.swift	2587	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog/DSCatalog+Components.swift	2692	מסכים וממשק
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog/DSCatalog+IconCapsule.swift	2319	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog/DSCatalog+Motion.swift	1624	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog/DSCatalog+Spacing.swift	3320	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog/DSCatalog+Surfaces.swift	2044	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog/DSCatalog+Typography.swift	2364	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog/DSCatalog.swift	1859	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Controls/IconCapsuleButton.swift	1977	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Controls/PinkhaButtonStyle.swift	2449	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Controls/SoftPressButtonStyle.swift	1114	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/CoverCatalog.swift	4218	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/CoverImageView.swift	2517	מסכים וממשק
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/LockToolbarButton.swift	3315	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/PropertyInputRow.swift	6067	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/SectionHeader.swift	885	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Surfaces/ElevatedInterfaceLevel.swift	5420	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Surfaces/PinkhaSurface.swift	2275	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/SystemAlertCard.swift	7505	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Theme/PinkhaTheme+Environment.swift	800	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Theme/PinkhaTheme.swift	1794	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Tokens/PinkhaAccents.swift	2832	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Tokens/PinkhaColors.swift	3235	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Tokens/PinkhaMotion.swift	1192	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Tokens/PinkhaRadius.swift	1125	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Tokens/PinkhaSpacing.swift	1558	מימוש
+app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Typography/PinkhaTextStyle.swift	2896	מימוש
+app/Packages/PinkhaFFI/Package.swift	1207	בנייה וכלים
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/BlockContent.swift	8599	מימוש
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/Book.swift	3349	מימוש
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/DateGrouping.swift	4574	מימוש
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/Entry.swift	2197	מימוש
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/Leaf.swift	15285	מימוש
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/PinkhaApi+Typed.swift	5325	שירותים וליבה
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/Property.swift	4991	מימוש
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/PropertyValue.swift	4256	מימוש
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/View.swift	5957	מסכים וממשק
+app/Packages/PinkhaFFI/Sources/PinkhaFFI/pinkha.swift	178694	מימוש
+app/Packages/PinkhaFeatures/Package.resolved	392	משאבים ונכסים
+app/Packages/PinkhaFeatures/Package.swift	4998	בנייה וכלים
+app/Packages/PinkhaFeatures/Sources/BookFeature/BookCascadeDialogs.swift	2974	מימוש
+app/Packages/PinkhaFeatures/Sources/BookFeature/BookHeader.swift	9528	מימוש
+app/Packages/PinkhaFeatures/Sources/BookFeature/BookToolbar.swift	14813	מימוש
+app/Packages/PinkhaFeatures/Sources/BookFeature/BookView.swift	5506	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/BookFeature/BookViewModel.swift	43561	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/BookFeature/BooksHomeView.swift	6850	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/BookFeature/Sheets/BookDateGroupingSheet.swift	10445	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/BookFeature/Sheets/BookFilterSheet.swift	3160	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/BookFeature/Sheets/BookPropertiesSheet.swift	5229	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookBoardView.swift	4291	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookCalendarView.swift	10704	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookGalleryView.swift	3205	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookGroupHeader.swift	1961	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookListView.swift	20436	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookTableView.swift	32039	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/ImportFeature/BearImportView.swift	7430	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/ImportFeature/CraftCombinedImportView.swift	12836	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/ImportFeature/CraftTextBundleImportView.swift	7073	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/ImportFeature/NotionImportView.swift	31634	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/ImportFeature/NotionOAuth2.swift	15798	מימוש
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks/BlockRows.swift	39959	מימוש
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks/BlockRowsExtra.swift	7905	מימוש
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks/EmbedMetadata.swift	9776	מימוש
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks/EmbedRowView.swift	9608	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks/QuoteChrome.swift	672	מימוש
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks/TorahSourceQuoteRowView.swift	2527	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/EditableBlock.swift	5000	מימוש
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/EmojiPicker.swift	6372	מימוש
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/ExpandingBlockFAB.swift	5653	מימוש
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafDecor.swift	9956	מימוש
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafOverflowMenu.swift	19040	מימוש
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafTitle.swift	7194	מימוש
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafView+BlockCallbacks.swift	25368	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafView+Toolbar.swift	20846	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafView.swift	59582	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewHelpers.swift	9309	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewModel+Blocks.swift	23849	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewModel+Persistence.swift	8381	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewModel+TitleCover.swift	7886	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewModel+TorahInsertion.swift	6011	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewModel+Undo.swift	2306	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/LeafViewModel.swift	10086	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/TorahDocumentInsertionBridge.swift	3148	שירותים וליבה
+app/Packages/PinkhaFeatures/Sources/LeafFeature/ReaderSettingsSheet.swift	34135	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/ReaderThemeCustomizationSheet.swift	31114	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Sheets/BindLeafToBookSheet.swift	7475	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/Sheets/LeafPublishDateSheet.swift	3862	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LeafFeature/TabManager.swift	8841	שירותים וליבה
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/AllLeavesSwitcher.swift	11362	מימוש
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/CompostView.swift	11660	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/CreateBubble.swift	15599	מימוש
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/CreateLeafSheet.swift	20782	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/DraggedItem.swift	3158	מימוש
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/DuplicatesView.swift	11688	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/InboxView.swift	1494	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LeafContextMenu.swift	5010	מימוש
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LibraryEmptyState.swift	494	מימוש
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LibraryRoute.swift	923	מימוש
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LibraryRow.swift	6048	מימוש
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LibraryView+Sort.swift	15332	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/LibraryView.swift	39085	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/PinkhaStore+Composer.swift	6942	שירותים וליבה
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/RecentStrip.swift	15114	מימוש
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/ShelfCascadeDialogs.swift	1884	מימוש
+app/Packages/PinkhaFeatures/Sources/LibraryFeature/ShelfView.swift	28887	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/SearchFeature/SearchView.swift	12067	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/TorahKnowledgeFeature/TorahKnowledgeView.swift	11366	מסכים וממשק
+app/Packages/PinkhaFeatures/Sources/TorahKnowledgeFeature/TorahKnowledgeViewModel.swift	5312	מסכים וממשק
+app/Packages/PinkhaRichText/Package.swift	1157	בנייה וכלים
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/ExpandingTextView.swift	5303	מסכים וממשק
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/MarkdownShortcuts.swift	4060	מימוש
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/MentionBar.swift	5546	מימוש
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/ReferenceCommandPopover.swift	15292	מימוש
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextAttributes.swift	4478	מימוש
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextConversion.swift	10574	מימוש
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditor.swift	21957	מימוש
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditorCoordinator+Menus.swift	13427	מימוש
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditorCoordinator+Selection.swift	8444	מימוש
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditorCoordinator+Style.swift	8718	מימוש
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditorCoordinator+Toolbar.swift	19538	מימוש
+app/Packages/PinkhaRichText/Sources/PinkhaRichText/RichTextEditorCoordinator.swift	41914	מימוש
+app/Packages/PinkhaTorah/Package.swift	1309	בנייה וכלים
+app/Packages/PinkhaTorah/Sources/CSQLite/module.modulemap	80	משאבים ונכסים
+app/Packages/PinkhaTorah/Sources/CSQLite/shim.h	21	מימוש
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/FixtureTorahProvider.swift	9308	שירותים וליבה
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/Hierarchy/SefariaHierarchyProvider.swift	9220	שירותים וליבה
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/Hierarchy/TorahSourceHierarchy.swift	4693	מימוש
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/Models.swift	6722	מודלים וחוזים
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/ProviderProtocols.swift	3175	שירותים וליבה
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/SefariaClient.swift	2570	שירותים וליבה
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/SefariaProviders.swift	11083	שירותים וליבה
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/SefariaTextRelationships.swift	8505	מימוש
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/TorahInspectorRepository+Pinkha.swift	819	שירותים וליבה
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/TorahReferenceUtil.swift	2417	מימוש
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/TorahStore.swift	15728	שירותים וליבה
+app/Packages/PinkhaTorah/Sources/PinkhaTorahCore/TorahWorkspace.swift	8390	מימוש
+app/Packages/PinkhaTorah/Sources/PinkhaTorahUI/Resources/en.lproj/Localizable.strings	1285	מסכים וממשק
+app/Packages/PinkhaTorah/Sources/PinkhaTorahUI/Resources/he.lproj/Localizable.strings	1599	מסכים וממשק
+app/Packages/PinkhaTorah/Sources/PinkhaTorahUI/TorahAddLinkControl.swift	1903	מסכים וממשק
+app/Packages/PinkhaTorah/Sources/PinkhaTorahUI/TorahAssociationSheet.swift	11104	מסכים וממשק
+app/Packages/PinkhaTorah/Sources/PinkhaTorahUI/TorahInspectorView.swift	4042	מסכים וממשק
+app/Packages/PinkhaTorah/Sources/PinkhaTorahUI/TorahKindAppearance.swift	798	מסכים וממשק
+app/Packages/PinkhaTorah/Sources/PinkhaTorahUI/TorahLeafAssociationsPreview.swift	3534	מסכים וממשק
+app/Packages/PinkhaTorah/Sources/PinkhaTorahUI/TorahPlatformSupport.swift	608	מסכים וממשק
+app/Packages/PinkhaTorah/Sources/PinkhaTorahUI/TorahStrings.swift	1685	מסכים וממשק
+app/Packages/PinkhaTorah/Tests/PinkhaTorahCoreTests/SefariaProviderTests.swift	16367	בדיקות
+app/Packages/PinkhaTorah/Tests/PinkhaTorahCoreTests/TorahInspectorAdapterTests.swift	2500	בדיקות
+app/Packages/PinkhaTorah/Tests/PinkhaTorahCoreTests/TorahInspectorRepositoryTests.swift	8593	בדיקות
+app/Packages/PinkhaTorah/Tests/PinkhaTorahCoreTests/TorahKnowledgeHierarchyTests.swift	15595	בדיקות
+app/Packages/PinkhaTorah/Tests/PinkhaTorahCoreTests/TorahReaderStateMachineTests.swift	5725	בדיקות
+app/Packages/PinkhaTorah/Tests/PinkhaTorahCoreTests/TorahStoreTests.swift	9345	בדיקות
+app/Pinkha.icon/Assets/bol.png	25700191	משאבים ונכסים
+app/Pinkha.icon/icon.json	595	משאבים ונכסים
+app/Pinkha.xcodeproj/project.pbxproj	68223	בנייה וכלים
+app/Pinkha.xcodeproj/project.xcworkspace/contents.xcworkspacedata	135	משאבים ונכסים
+app/Pinkha.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved	392	משאבים ונכסים
+app/Pinkha.xcodeproj/xcshareddata/xcschemes/Pinkha.xcscheme	6758	בנייה וכלים
+app/Pinkha.xcodeproj/xcshareddata/xcschemes/PinkhaRelease.xcscheme	3274	בנייה וכלים
+app/Pinkha.xctestplan	855	בנייה וכלים
+app/Resources/Fonts/OFL/Newsreader-Bold.ttf	118712	משאבים ונכסים
+app/Resources/Fonts/OFL/Newsreader-BoldItalic.ttf	131232	משאבים ונכסים
+app/Resources/Fonts/OFL/Newsreader-Italic.ttf	129200	משאבים ונכסים
+app/Resources/Fonts/OFL/Newsreader-Regular.ttf	118280	משאבים ונכסים
+app/Resources/Fonts/OFL/OFL-Newsreader.txt	4394	תיעוד
+app/Resources/Fonts/OFL/OFL-PlayfairDisplay.txt	4449	תיעוד
+app/Resources/Fonts/OFL/PlayfairDisplay-Bold.ttf	194916	משאבים ונכסים
+app/Resources/Fonts/OFL/PlayfairDisplay-BoldItalic.ttf	178304	משאבים ונכסים
+app/Resources/Fonts/OFL/PlayfairDisplay-Italic.ttf	177872	משאבים ונכסים
+app/Resources/Fonts/OFL/PlayfairDisplay-Regular.ttf	194576	משאבים ונכסים
+app/Shared/ChavrusaNotesShared.swift	3186	מימוש
+app/Sources/App/AppDelegate.swift	3710	מימוש
+app/Sources/App/ChavrusaNotesAppIntents.swift	836	מימוש
+app/Sources/App/Composer+QuickActions.swift	1739	מימוש
+app/Sources/App/ContentView.swift	33377	מסכים וממשק
+app/Sources/App/ExternalCaptureImporter.swift	2821	מימוש
+app/Sources/App/PinkhaApp.swift	4428	מימוש
+app/Sources/App/SplashView.swift	2255	מסכים וממשק
+app/Sources/Assets.xcassets/AppIcon.appiconset/Contents.json	177	משאבים ונכסים
+app/Sources/Assets.xcassets/Contents.json	63	משאבים ונכסים
+app/Sources/Assets.xcassets/LaunchLogo.imageset/Contents.json	301	משאבים ונכסים
+app/Sources/Assets.xcassets/LaunchLogo.imageset/bol.png	25700191	משאבים ונכסים
+app/Sources/Info.plist	4729	בנייה וכלים
+app/Sources/InfoPlist.xcstrings	1122	משאבים ונכסים
+app/Sources/Localizable.xcstrings	172328	משאבים ונכסים
+app/Sources/Pinkha.entitlements	973	בנייה וכלים
+app/Tests/Integration/BlockHierarchyTests.swift	4558	בדיקות
+app/Tests/Integration/BlockOpsTests.swift	3968	בדיקות
+app/Tests/Integration/BulkLifecycleTests.swift	4326	בדיקות
+app/Tests/Integration/BundledFontLoadingTests.swift	2703	בדיקות
+app/Tests/Integration/ColorPersistenceTests.swift	4163	בדיקות
+app/Tests/Integration/ConcurrencyTests.swift	1983	בדיקות
+app/Tests/Integration/CoverImageTests.swift	2662	בדיקות
+app/Tests/Integration/DatabaseApiTests.swift	1879	בדיקות
+app/Tests/Integration/DatabaseEntitiesTests.swift	3191	בדיקות
+app/Tests/Integration/DatabaseQueriesTests.swift	5415	בדיקות
+app/Tests/Integration/DatabaseViewModelTests.swift	11278	בדיקות
+app/Tests/Integration/DocumentApiTests.swift	2778	בדיקות
+app/Tests/Integration/DocumentViewModelTests.swift	6541	בדיקות
+app/Tests/Integration/EdgeCasesTests.swift	3693	בדיקות
+app/Tests/Integration/EdgeOpsTests.swift	3957	בדיקות
+app/Tests/Integration/ImportIntegrationTests.swift	10056	בדיקות
+app/Tests/Integration/LibraryExportPersistenceTests.swift	2928	בדיקות
+app/Tests/Integration/LibrarySnapshotsPersistenceTests.swift	5064	בדיקות
+app/Tests/Integration/PerformanceTests.swift	2404	בדיקות
+app/Tests/Integration/PersistenceTests.swift	3031	בדיקות
+app/Tests/Integration/ReaderSettingsPersistenceTests.swift	5339	בדיקות
+app/Tests/Integration/ResilienceFFITests.swift	1570	בדיקות
+app/Tests/Integration/SearchTests.swift	2060	בדיקות
+app/Tests/Integration/SnapshotRestoreTests.swift	3520	בדיקות
+app/Tests/Integration/VMErrorHandlingTests.swift	2789	בדיקות
+app/Tests/UI/BlockParagraphBreakUITests.swift	1948	בדיקות
+app/Tests/UI/BlockPickerUITests.swift	2122	בדיקות
+app/Tests/UI/EditorFocusIndentUITests.swift	5505	בדיקות
+app/Tests/UI/EmptyStateUITests.swift	1028	בדיקות
+app/Tests/UI/HomeScreenUITests.swift	2755	בדיקות
+app/Tests/UI/ImportUITests.swift	9115	בדיקות
+app/Tests/UI/LeafIdleCPUTests.swift	1903	בדיקות
+app/Tests/UI/PasteCrashUITests.swift	6898	בדיקות
+app/Tests/UI/ReaderCustomizeSheetUITests.swift	4033	בדיקות
+app/Tests/UI/SearchTabUITests.swift	4344	בדיקות
+app/Tests/UI/SeededDataUITests.swift	1836	בדיקות
+app/Tests/UI/SwipeDeleteUITests.swift	1106	בדיקות
+app/Tests/UI/TorahAssociationsUITests.swift	14489	בדיקות
+app/Tests/Unit/AttributedRoundTripTests.swift	8400	בדיקות
+app/Tests/Unit/BlockContentFfiTests.swift	7345	בדיקות
+app/Tests/Unit/BlockReturnSemanticsTests.swift	2925	בדיקות
+app/Tests/Unit/CodableRoundTripTests.swift	5799	בדיקות
+app/Tests/Unit/CoverBackupTests.swift	4670	בדיקות
+app/Tests/Unit/CoverCatalogTests.swift	1937	בדיקות
+app/Tests/Unit/CreateBubbleContextTests.swift	2401	בדיקות
+app/Tests/Unit/DatabaseModelsTests.swift	8928	בדיקות
+app/Tests/Unit/DuplicatePlanTests.swift	2283	בדיקות
+app/Tests/Unit/EditableBlockTests.swift	2391	בדיקות
+app/Tests/Unit/EditorFocusRequestStateTests.swift	1201	בדיקות
+app/Tests/Unit/EmbedSecurityTests.swift	3463	בדיקות
+app/Tests/Unit/FontHelpersTests.swift	2202	בדיקות
+app/Tests/Unit/HelpersTests.swift	3157	בדיקות
+app/Tests/Unit/LaunchCensusTests.swift	8184	בדיקות
+app/Tests/Unit/LibraryExportTests.swift	1607	בדיקות
+app/Tests/Unit/LibrarySnapshotsTests.swift	4350	בדיקות
+app/Tests/Unit/MalformedJSONTests.swift	2688	בדיקות
+app/Tests/Unit/MarkdownShortcutTests.swift	2456	בדיקות
+app/Tests/Unit/ModelsTests.swift	4500	בדיקות
+app/Tests/Unit/NotionOAuth2Tests.swift	8733	בדיקות
+app/Tests/Unit/NotionReimportTests.swift	1160	בדיקות
+app/Tests/Unit/ObservabilityTests.swift	1274	בדיקות
+app/Tests/Unit/PinkhaSurfaceTokenTests.swift	4188	בדיקות
+app/Tests/Unit/ReaderFontCatalogueTests.swift	2949	בדיקות
+app/Tests/Unit/ReaderModeTests.swift	3934	בדיקות
+app/Tests/Unit/ReaderThemeOptionTests.swift	4230	בדיקות
+app/Tests/Unit/ResilienceTests.swift	4294	בדיקות
+app/Tests/Unit/TabSelectionTests.swift	1392	בדיקות
+app/Tests/Unit/ThemeColorSchemeTests.swift	2511	בדיקות
+app/Tests/Unit/TitleNavBarHysteresisTests.swift	1824	בדיקות
+app/project.yml	9220	בנייה וכלים
+build-xcframework.sh	2273	מימוש
+build.rs	75	מימוש
+crates/chaqaq/Cargo.toml	525	בנייה וכלים
+crates/chaqaq/LICENSE-APACHE	11358	משאבים ונכסים
+crates/chaqaq/LICENSE-MIT	1065	משאבים ונכסים
+crates/chaqaq/README.md	1915	תיעוד
+crates/chaqaq/src/commands.rs	9502	מימוש
+crates/chaqaq/src/document.rs	2235	מימוש
+crates/chaqaq/src/editor.rs	5496	מימוש
+crates/chaqaq/src/lib.rs	1354	מימוש
+crates/chaqaq/src/parser.rs	10538	מימוש
+crates/chaqaq/src/rich_text.rs	11437	מימוש
+crates/pinkha-mcp/Cargo.toml	379	בנייה וכלים
+crates/pinkha-mcp/README.md	2782	תיעוד
+crates/pinkha-mcp/src/lib.rs	437	מימוש
+crates/pinkha-mcp/src/main.rs	4175	מימוש
+crates/pinkha-mcp/src/protocol.rs	1913	מימוש
+crates/pinkha-mcp/src/tools.rs	42061	מימוש
+crates/pinkha-mcp/tests/dispatch.rs	26344	בדיקות
+crates/pinkha-mcp/tests/protocol.rs	3142	בדיקות
+crates/realm-codec/Cargo.toml	454	בנייה וכלים
+crates/realm-codec/README.md	1900	תיעוד
+crates/realm-codec/src/format.rs	5957	מימוש
+crates/realm-codec/src/lib.rs	22172	מימוש
+crates/realm-codec/src/reader.rs	24521	מימוש
+crates/realm-codec/src/write.rs	26339	מימוש
+crates/realm-codec/tests/craft_integration.rs	14255	בדיקות
+crates/realm-codec/tests/reader_new_format.rs	35396	בדיקות
+crates/realm-codec/tests/reader_old_format.rs	14181	בדיקות
+extensions/torah/fixtures/sefaria/name-ref.json	82	משאבים ונכסים
+extensions/torah/fixtures/sefaria/ref.json	69	משאבים ונכסים
+extensions/torah/fixtures/sefaria/topics.json	80	משאבים ונכסים
+extensions/torah/fixtures/sefaria/words.json	104	משאבים ונכסים
+extensions/torah/scripts/build-with-torah.sh	340	מימוש
+extensions/torah/scripts/run-torah-ui-tests.sh	869	מימוש
+fastlane/.env.example	349	משאבים ונכסים
+fastlane/Appfile	329	משאבים ונכסים
+fastlane/Fastfile	3441	בנייה וכלים
+fastlane/Matchfile	378	משאבים ונכסים
+fastlane/Pluginfile	101	משאבים ונכסים
+fastlane/changelog.txt	68	תיעוד
+src/application/book_repository.rs	2138	שירותים וליבה
+src/application/book_use_cases/crud.rs	10706	מימוש
+src/application/book_use_cases/mod.rs	170	מימוש
+src/application/book_use_cases/properties.rs	5161	מימוש
+src/application/book_use_cases/query.rs	31627	מימוש
+src/application/book_use_cases/search_rollup.rs	5996	מימוש
+src/application/book_use_cases/views.rs	11043	מסכים וממשק
+src/application/error.rs	3687	מימוש
+src/application/mod.rs	196	מימוש
+src/application/repository.rs	4277	שירותים וליבה
+src/application/resilience.rs	4385	מימוש
+src/application/shelf_repository.rs	1985	שירותים וליבה
+src/application/shelf_use_cases.rs	3049	מימוש
+src/application/unit_of_work.rs	7880	מימוש
+src/application/use_cases/blocks.rs	33120	מימוש
+src/application/use_cases/book_leaf_sync.rs	20588	מימוש
+src/application/use_cases/duplicates.rs	33017	מימוש
+src/application/use_cases/leaf.rs	12986	מימוש
+src/application/use_cases/mod.rs	205	מימוש
+src/application/use_cases/search.rs	16217	מימוש
+src/application/use_cases/trash.rs	4225	מימוש
+src/bin/uniffi-bindgen.rs	48	מימוש
+src/domain/book/book.rs	6714	מימוש
+src/domain/book/entry.rs	3728	מימוש
+src/domain/book/mod.rs	175	מימוש
+src/domain/book/property.rs	4321	מימוש
+src/domain/book/view.rs	9586	מסכים וממשק
+src/domain/commands.rs	90	מימוש
+src/domain/editor.rs	29	מימוש
+src/domain/leaf.rs	22735	מימוש
+src/domain/mod.rs	112	מימוש
+src/domain/parser.rs	30	מימוש
+src/domain/rich_text.rs	34	מימוש
+src/domain/shelf.rs	3722	מימוש
+src/extractors/bear/mapper.rs	16708	מימוש
+src/extractors/bear/mod.rs	3990	מימוש
+src/extractors/bear/reader.rs	3343	מימוש
+src/extractors/bear/schema.rs	987	מודלים וחוזים
+src/extractors/craft/client.rs	670	שירותים וליבה
+src/extractors/craft/mapper.rs	262	מימוש
+src/extractors/craft/mod.rs	13563	מימוש
+src/extractors/craft/schema.rs	258	מודלים וחוזים
+src/extractors/craft_combined/mod.rs	14623	מימוש
+src/extractors/craft_textbundle/mod.rs	9764	מימוש
+src/extractors/mod.rs	6035	מימוש
+src/extractors/notion/assets.rs	9430	מימוש
+src/extractors/notion/client.rs	14638	שירותים וליבה
+src/extractors/notion/diagnostics.rs	1934	מימוש
+src/extractors/notion/mapper.rs	39704	מימוש
+src/extractors/notion/mentions.rs	12979	מימוש
+src/extractors/notion/mod.rs	50068	מימוש
+src/extractors/notion/reimport.rs	11768	מימוש
+src/extractors/notion/schema.rs	18524	מודלים וחוזים
+src/extractors/traits.rs	2234	מימוש
+src/ffi/books.rs	21191	מימוש
+src/ffi/demo.rs	10823	מימוש
+src/ffi/error.rs	1922	מימוש
+src/ffi/extractors.rs	15900	מימוש
+src/ffi/leaves.rs	20341	מימוש
+src/ffi/library.rs	17811	מימוש
+src/ffi/mod.rs	3790	מימוש
+src/ffi/shelves.rs	7737	מימוש
+src/ffi/types.rs	11754	מודלים וחוזים
+src/ffi/validation.rs	2274	מימוש
+src/infrastructure/book_store.rs	5190	שירותים וליבה
+src/infrastructure/json_store.rs	5782	שירותים וליבה
+src/infrastructure/library_file.rs	15611	מימוש
+src/infrastructure/migrations.rs	23337	מימוש
+src/infrastructure/mod.rs	192	מימוש
+src/infrastructure/no_op_unit_of_work.rs	9711	מימוש
+src/infrastructure/sqlite_book_store.rs	15436	שירותים וליבה
+src/infrastructure/sqlite_leaf_store.rs	38865	שירותים וליבה
+src/infrastructure/sqlite_shelf_store.rs	14334	שירותים וליבה
+src/lib.rs	1335	מימוש
+src/main.rs	281	מימוש
+src/pinkha.udl	28917	משאבים ונכסים
+swift-bindings/pinkhaFFI.h	88602	מימוש
+swift-bindings/pinkhaFFI.modulemap	128	משאבים ונכסים
+tests/e2e_block_ops.rs	11372	בדיקות
+tests/e2e_book.rs	16007	בדיקות
+tests/e2e_delete.rs	5402	בדיקות
+tests/e2e_editor.rs	3485	בדיקות
+tests/e2e_leaves.rs	4278	בדיקות
+tests/e2e_search.rs	6428	בדיקות
+tests/integration_bear.rs	3424	בדיקות
+tests/integration_block_ops.rs	15716	בדיקות
+tests/integration_book.rs	23285	בדיקות
+tests/integration_craft.rs	2534	בדיקות
+tests/integration_db_doc_sync.rs	4942	בדיקות
+tests/integration_delete.rs	5204	בדיקות
+tests/integration_editor.rs	2802	בדיקות
+tests/integration_ffi.rs	96845	בדיקות
+tests/integration_folder_store.rs	12723	בדיקות
+tests/integration_notion_mention_rewrite.rs	4142	בדיקות
+tests/integration_retry.rs	3613	בדיקות
+tests/integration_search.rs	8095	בדיקות
+tests/integration_soft_delete.rs	5894	בדיקות
+tests/integration_storage.rs	2308	בדיקות
+utilities/docs/BOOKS-READER-SETTINGS-RE.md	31153	תיעוד
+utilities/docs/FONT-SUBSTITUTION.md	5197	תיעוד
+utilities/docs/IMPORT-AUDIT.md	6242	תיעוד
+utilities/docs/SAFARI-TAB-GRID-RE.md	18012	תיעוד
+utilities/docs/SELF-HOSTED-RUNNER.md	12362	תיעוד
+utilities/docs/UI-AUDIT.md	4915	תיעוד
+utilities/docs/VOCABULARY.md	9810	תיעוד
+utilities/docs/books-reference/.gitignore	344	משאבים ונכסים
+utilities/docs/books-reference/README.md	1962	תיעוד
+utilities/documents/3a753881-3741-40b2-adc6-8631926d2a11.json	818	משאבים ונכסים
+utilities/documents/4b7a6752-2656-4fc5-bfdb-535aa13e2231.json	820	משאבים ונכסים
+utilities/documents/5633340b-4d73-4e32-92c6-756215b33928.json	818	משאבים ונכסים
+utilities/documents/7dfc03ae-bcaa-4444-848f-7094cd84933f.json	820	משאבים ונכסים
+utilities/documents/9ff94cf3-5c58-4eba-8057-728acb11fb06.json	820	משאבים ונכסים
+utilities/scripts/apple-provisioning.py	8135	מימוש
+utilities/scripts/captures.sh	8099	מימוש
+utilities/scripts/ensure-ffi-fresh.sh	4610	מימוש
+utilities/scripts/hooks/pre-commit	3348	משאבים ונכסים
+utilities/scripts/install-hooks.sh	2381	מימוש
+utilities/scripts/patch-app-icon.rb	3696	מימוש
+utilities/scripts/rename-to-leaf-book.py	5836	מימוש
+utilities/scripts/run-on-both.sh	8786	מימוש
+utilities/scripts/run-on-device.sh	8457	מימוש
+utilities/scripts/run-on-sim.sh	8309	מימוש
+utilities/scripts/setup-aliases.sh	2233	מימוש
+utilities/scripts/simulateur-jetable.sh	4903	מימוש
+utilities/scripts/simulateur.py	4233	מימוש
+utilities/scripts/verify-apple-identity.py	2241	מודלים וחוזים
+utilities/scripts/verify-testflight-build.py	1951	מימוש
+utilities/sessions/copy-past.md	270976	תיעוד
