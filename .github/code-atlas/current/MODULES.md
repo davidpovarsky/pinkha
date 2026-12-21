@@ -1,53 +1,61 @@
-# pinkha · מפת תיקיות מימוש חיה (master)
+# pinkha · מפת תיקיות מימוש חיה (upstream-sync/pinkha-20261222)
 
-[חזרה ל־CODE_ATLAS](../../../CODE_ATLAS.md) · ענף `master` · גרסה `b0e755ae47` · סונכרן `2026-12-21`
+[חזרה ל־CODE_ATLAS](../../../CODE_ATLAS.md) · ענף `upstream-sync/pinkha-20261222` · גרסה `27afcf0f18` · סונכרן `2026-12-21`
 
 | תיקייה | קובצי קוד | תחומים | דוגמה |
 |---|---:|---|---|
+| `app/Tests/Unit` | 29 | בדיקות | `app/Tests/Unit/AttributedRoundTripTests.swift` |
+| `app/Tests/Integration` | 25 | בדיקות | `app/Tests/Integration/BlockHierarchyTests.swift` |
 | `tests` | 20 | בדיקות | `tests/e2e_block_ops.rs` |
-| `app/Tests/Integration` | 19 | בדיקות | `app/Tests/Integration/BlockHierarchyTests.swift` |
-| `app/Packages/PinkhaFeatures/Sources/LibraryFeature` | 16 | מימוש · מסכים וממשק · שירותים וליבה | `app/Packages/PinkhaFeatures/Sources/LibraryFeature/AllLeavesSwitcher.swift` |
-| `app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor` | 14 | מימוש · מסכים וממשק | `app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/EditableBlock.swift` |
-| `app/Tests/Unit` | 13 | בדיקות | `app/Tests/Unit/AttributedRoundTripTests.swift` |
+| `app/Packages/PinkhaCore/Sources/PinkhaCore` | 19 | מימוש · מסכים וממשק · שירותים וליבה | `app/Packages/PinkhaCore/Sources/PinkhaCore/AppSettings.swift` |
+| `app/Packages/PinkhaFeatures/Sources/LibraryFeature` | 17 | מימוש · מסכים וממשק · שירותים וליבה | `app/Packages/PinkhaFeatures/Sources/LibraryFeature/AllLeavesSwitcher.swift` |
+| `app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor` | 15 | מימוש · מסכים וממשק | `app/Packages/PinkhaFeatures/Sources/LeafFeature/Editor/EditableBlock.swift` |
 | `app/Packages/PinkhaRichText/Sources/PinkhaRichText` | 11 | מימוש · מסכים וממשק | `app/Packages/PinkhaRichText/Sources/PinkhaRichText/ExpandingTextView.swift` |
-| `app/Packages/PinkhaCore/Sources/PinkhaCore` | 10 | מימוש · מסכים וממשק · שירותים וליבה | `app/Packages/PinkhaCore/Sources/PinkhaCore/AppSettings.swift` |
+| `utilities/scripts` | 11 | מימוש | `utilities/scripts/captures.sh` |
+| `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog` | 10 | מימוש · מסכים וממשק | `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Catalog/DSCatalog+Accents.swift` |
 | `app/Packages/PinkhaFFI/Sources/PinkhaFFI` | 10 | מימוש · מסכים וממשק · שירותים וליבה | `app/Packages/PinkhaFFI/Sources/PinkhaFFI/BlockContent.swift` |
-| `src/ffi` | 9 | מודלים וחוזים · מימוש | `src/ffi/books.rs` |
+| `app/Tests/UI` | 10 | בדיקות | `app/Tests/UI/BlockPickerUITests.swift` |
+| `src/ffi` | 10 | מודלים וחוזים · מימוש | `src/ffi/books.rs` |
+| `src/infrastructure` | 9 | מימוש · שירותים וליבה | `src/infrastructure/book_store.rs` |
 | `src/application` | 8 | מימוש · שירותים וליבה | `src/application/book_repository.rs` |
-| `src/infrastructure` | 8 | מימוש · שירותים וליבה | `src/infrastructure/book_store.rs` |
+| `src/extractors/notion` | 8 | מודלים וחוזים · מימוש · שירותים וליבה | `src/extractors/notion/assets.rs` |
+| `.github/scripts` | 7 | בנייה וכלים | `.github/scripts/asc.py` |
+| `src/application/use_cases` | 7 | מימוש | `src/application/use_cases/blocks.rs` |
 | `src/domain` | 7 | מימוש | `src/domain/commands.rs` |
-| `utilities/scripts` | 7 | מימוש | `utilities/scripts/install-hooks.sh` |
+| `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem` | 6 | מימוש · מסכים וממשק | `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/CoverCatalog.swift` |
 | `app/Packages/PinkhaFeatures/Sources/BookFeature` | 6 | מימוש · מסכים וממשק | `app/Packages/PinkhaFeatures/Sources/BookFeature/BookCascadeDialogs.swift` |
 | `app/Packages/PinkhaFeatures/Sources/BookFeature/Views` | 6 | מסכים וממשק | `app/Packages/PinkhaFeatures/Sources/BookFeature/Views/BookBoardView.swift` |
-| `app/Tests/UI` | 6 | בדיקות | `app/Tests/UI/BlockPickerUITests.swift` |
 | `crates/chaqaq/src` | 6 | מימוש | `crates/chaqaq/src/commands.rs` |
 | `src/application/book_use_cases` | 6 | מימוש · מסכים וממשק | `src/application/book_use_cases/crud.rs` |
-| `src/application/use_cases` | 6 | מימוש | `src/application/use_cases/blocks.rs` |
-| `src/extractors/notion` | 6 | מודלים וחוזים · מימוש · שירותים וליבה | `src/extractors/notion/assets.rs` |
-| `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem` | 5 | מימוש · מסכים וממשק | `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/CoverImageView.swift` |
+| `app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit` | 5 | מימוש · מסכים וממשק | `app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit/KeyboardSwipeDismiss.swift` |
+| `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Tokens` | 5 | מימוש | `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Tokens/PinkhaAccents.swift` |
 | `app/Packages/PinkhaFeatures/Sources/ImportFeature` | 5 | מימוש · מסכים וממשק | `app/Packages/PinkhaFeatures/Sources/ImportFeature/BearImportView.swift` |
 | `app/Sources/App` | 5 | מימוש · מסכים וממשק | `app/Sources/App/AppDelegate.swift` |
 | `src/domain/book` | 5 | מימוש · מסכים וממשק | `src/domain/book/book.rs` |
-| `app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit` | 4 | מימוש | `app/Packages/PinkhaCore/Sources/PinkhaCore/UIKit/KeyboardSwipeDismiss.swift` |
 | `app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks` | 4 | מימוש · מסכים וממשק | `app/Packages/PinkhaFeatures/Sources/LeafFeature/Blocks/BlockRows.swift` |
 | `crates/pinkha-mcp/src` | 4 | מימוש | `crates/pinkha-mcp/src/lib.rs` |
 | `crates/realm-codec/src` | 4 | מימוש | `crates/realm-codec/src/format.rs` |
 | `src/extractors/bear` | 4 | מודלים וחוזים · מימוש | `src/extractors/bear/mapper.rs` |
 | `src/extractors/craft` | 4 | מודלים וחוזים · מימוש · שירותים וליבה | `src/extractors/craft/client.rs` |
+| `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Controls` | 3 | מימוש | `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Controls/IconCapsuleButton.swift` |
 | `app/Packages/PinkhaFeatures/Sources/BookFeature/Sheets` | 3 | מסכים וממשק | `app/Packages/PinkhaFeatures/Sources/BookFeature/Sheets/BookDateGroupingSheet.swift` |
+| `app/Packages/PinkhaFeatures/Sources/LeafFeature` | 3 | מסכים וממשק · שירותים וליבה | `app/Packages/PinkhaFeatures/Sources/LeafFeature/ReaderSettingsSheet.swift` |
 | `crates/realm-codec/tests` | 3 | בדיקות | `crates/realm-codec/tests/craft_integration.rs` |
 | `.` | 2 | מימוש | `build-xcframework.sh` |
 | `app/Packages/PinkhaComposer/Sources/PinkhaComposer` | 2 | מימוש | `app/Packages/PinkhaComposer/Sources/PinkhaComposer/Composer.swift` |
+| `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Surfaces` | 2 | מימוש | `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Surfaces/ElevatedInterfaceLevel.swift` |
+| `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Theme` | 2 | מימוש | `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Theme/PinkhaTheme+Environment.swift` |
 | `app/Packages/PinkhaFeatures/Sources/LeafFeature/Sheets` | 2 | מסכים וממשק | `app/Packages/PinkhaFeatures/Sources/LeafFeature/Sheets/BindLeafToBookSheet.swift` |
 | `crates/pinkha-mcp/tests` | 2 | בדיקות | `crates/pinkha-mcp/tests/dispatch.rs` |
 | `src` | 2 | מימוש | `src/lib.rs` |
 | `src/extractors` | 2 | מימוש | `src/extractors/mod.rs` |
+| `app/Captures/vitrine-app-store` | 1 | שירותים וליבה | `app/Captures/vitrine-app-store/composer.py` |
 | `app/Packages/PinkhaComposer` | 1 | בנייה וכלים | `app/Packages/PinkhaComposer/Package.swift` |
 | `app/Packages/PinkhaCore` | 1 | בנייה וכלים | `app/Packages/PinkhaCore/Package.swift` |
 | `app/Packages/PinkhaDesignSystem` | 1 | בנייה וכלים | `app/Packages/PinkhaDesignSystem/Package.swift` |
+| `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Typography` | 1 | מימוש | `app/Packages/PinkhaDesignSystem/Sources/PinkhaDesignSystem/Typography/PinkhaTextStyle.swift` |
 | `app/Packages/PinkhaFFI` | 1 | בנייה וכלים | `app/Packages/PinkhaFFI/Package.swift` |
 | `app/Packages/PinkhaFeatures` | 1 | בנייה וכלים | `app/Packages/PinkhaFeatures/Package.swift` |
-| `app/Packages/PinkhaFeatures/Sources/LeafFeature` | 1 | שירותים וליבה | `app/Packages/PinkhaFeatures/Sources/LeafFeature/TabManager.swift` |
 | `app/Packages/PinkhaFeatures/Sources/SearchFeature` | 1 | מסכים וממשק | `app/Packages/PinkhaFeatures/Sources/SearchFeature/SearchView.swift` |
 | `app/Packages/PinkhaRichText` | 1 | בנייה וכלים | `app/Packages/PinkhaRichText/Package.swift` |
 | `scripts` | 1 | מימוש | `scripts/validate-project-board.sh` |
