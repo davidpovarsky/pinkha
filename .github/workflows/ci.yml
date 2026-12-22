@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [app-store, beta-test, dev, device, master, "upstream-sync/**"]
+    branches: [app-store, beta-test, dev, device, master]
   pull_request:
     branches: [app-store, beta-test, dev, device, master]
 
